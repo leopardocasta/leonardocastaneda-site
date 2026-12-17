@@ -107,6 +107,12 @@ def nav_link(n, current):
     cur = ' aria-current="page"' if n["href"] == current else ""
     return f'<a href="{esc(n["href"])}"{cur}>{esc(n["label"])}</a>'
 
+def three_tag(p):
+    t = p.get("three")
+    if not t: return ""
+    model = f' data-model="{esc(t["model"])}"' if t.get("model") else ""
+    return f'<script type="module" src="js/floaters.js"{model} data-count="{t.get("count", 6)}"></script>\n'
+
 def page_html(p):
     nav = "".join(nav_link(n, p["file"]) for n in SITE["nav"])
     logo = SITE["logo"]
@@ -135,7 +141,7 @@ def page_html(p):
 {blocks}
 </main>
 <div class="social">{social}</div>
-</body>
+{three_tag(p)}</body>
 </html>
 """
 

@@ -3622,6 +3622,474 @@
      "gap": 8
     }
    ]
+  },
+  {
+   "file": "3d-test.html",
+   "title": "3D test",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "t_volumegasvoidblur3.jpg",
+    "repeat": "repeat",
+    "position": "center center",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "image",
+     "src": "2026 whitney biennial incendio igapo installation films about artists.jpg",
+     "alt": "Whitney Biennial 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "whitney-biennial.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "whitney biennial - 2026",
+       "link": "whitney-biennial.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux recall grotto artport screenshot.jpg",
+     "alt": "Camoflux Recall Grotto",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "whitney-artport.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "whitney artport - 2026",
+       "link": "whitney-artport.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 elektra machine mangrove nina gibelin souchon 09064.jpg",
+     "alt": "ELEKTRA Biennial 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "elektra-biennial.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "elektra montreal - 2026",
+       "link": "elektra-biennial.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux world inventory gansevoort tim kovolinko.jpg",
+     "alt": "The Art of the Game 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "art-of-the-game.html",
+     "tile2026": true,
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "the art of the game - 2026",
+       "link": "art-of-the-game.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda-crop-u392147.jpg",
+     "alt": "",
+     "link": "camofluxmangrovebiome.html",
+     "full": true,
+     "ratio": 1.7122,
+     "frame": [
+      -252,
+      1933,
+      841
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "camofluxmangrovebiome.html",
+       "left": 53.89,
+       "top": 92.03,
+       "width": 26.32,
+       "text": "perez art museum miami - 2024",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "06_herramientas_locust p-crop-u9164.jpg",
+     "alt": "",
+     "link": "locust-projects.html",
+     "full": true,
+     "ratio": 1.9355,
+     "frame": [
+      -260,
+      1933,
+      761
+     ],
+     "gap": 0,
+     "cropTop": 17,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "locust-projects.html",
+       "left": 56.39,
+       "top": 92.74,
+       "width": 22.71,
+       "text": "locust projects - 2022",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "04_hek_2021_instalcropleocastaneda.jpg",
+     "alt": "",
+     "link": "hek.html",
+     "full": true,
+     "ratio": 1.4145,
+     "frame": [
+      -262,
+      2095,
+      1018
+     ],
+     "gap": 0,
+     "overlap": 61,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "hek.html",
+       "left": 59.17,
+       "top": 87.03,
+       "width": 18.68,
+       "text": "hek basel - 2021",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "02 2021 mud found.jpg",
+     "alt": "",
+     "link": "mud.html",
+     "full": true,
+     "ratio": 1.4724,
+     "frame": [
+      -262,
+      1933,
+      1087
+     ],
+     "gap": 0,
+     "cropTop": 109,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "mud.html",
+       "left": 52.92,
+       "top": 86.4,
+       "width": 23.4,
+       "text": "mud foundation - 2021",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "01 gestacion jardin.jpg",
+     "alt": "",
+     "link": "museo-la-tertulia.html",
+     "full": true,
+     "ratio": 1.3913,
+     "frame": [
+      -262,
+      1932,
+      1035
+     ],
+     "gap": 0,
+     "overlap": 74,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "museo-la-tertulia.html",
+       "left": 56.32,
+       "top": 95.27,
+       "width": 23.4,
+       "text": "museo la tertulia - 2020",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "wolfsonian vid leo castaneda 03.jpg",
+     "alt": "",
+     "link": "wolfsonian.html",
+     "full": true,
+     "ratio": 1.3913,
+     "frame": [
+      -262,
+      1934,
+      1088
+     ],
+     "gap": 0,
+     "cropTop": 53,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "wolfsonian.html",
+       "left": 56.32,
+       "top": 95.36,
+       "width": 23.4,
+       "text": "wolfsonian museum - 2019",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda portable item crop 02 khoj new delhi gaming.jpg",
+     "alt": "",
+     "link": "khoj.html",
+     "full": true,
+     "ratio": 1.4953,
+     "frame": [
+      -262,
+      1934,
+      963
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "khoj.html",
+       "left": 54.86,
+       "top": 94.39,
+       "width": 23.61,
+       "text": "Khoj, New Delhi, india , 2015",
+       "size": 15,
+       "color": "#fefefe",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "castaneda_leo_02.jpg",
+     "alt": "",
+     "link": "vrfurnitureandsculptures.html",
+     "full": true,
+     "ratio": 1.5601,
+     "frame": [
+      -262,
+      1934,
+      1460
+     ],
+     "gap": 0,
+     "cropTop": 537,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "vrfurnitureandsculptures.html",
+       "left": 44.65,
+       "top": 93.17,
+       "width": 37.08,
+       "text": "Vr furniture and sculptures - 2013 - Present",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "left"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "04 l1withbwoverlayvisor painting leo castaneda.jpg",
+     "alt": "",
+     "link": "paintings.html",
+     "full": true,
+     "ratio": 1.3953,
+     "frame": [
+      -264,
+      1936,
+      1032
+     ],
+     "gap": 1,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "paintings.html",
+       "left": 52.36,
+       "top": 89.05,
+       "width": 25.14,
+       "text": "paintings",
+       "size": 14,
+       "color": "#3c3c3c",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "vr hoodie in action irl miami leo castaneda-crop-u19694.jpg",
+     "alt": "",
+     "link": "irl-instituremiami.html",
+     "full": true,
+     "ratio": 1.4739,
+     "frame": [
+      -264,
+      1936,
+      1094
+     ],
+     "gap": 0,
+     "cropTop": 117,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "irl-instituremiami.html",
+       "left": 52.36,
+       "top": 94.37,
+       "width": 25.14,
+       "text": "irl institute Miami 2016",
+       "size": 14,
+       "color": "#3c3c3c",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "mangrove bw.jpg",
+     "alt": "",
+     "link": "video-games.html",
+     "full": true,
+     "ratio": 1.519,
+     "frame": [
+      -260,
+      1932,
+      1091
+     ],
+     "gap": 0,
+     "cropTop": 143,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "video-games.html",
+       "left": 57.57,
+       "top": 92.72,
+       "width": 17.92,
+       "text": "video games",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda level one-preview 05 (2).jpg",
+     "alt": "",
+     "link": "bronxmuseum.html",
+     "full": true,
+     "ratio": 1.5635,
+     "frame": [
+      -259,
+      1930,
+      921
+     ],
+     "gap": 2,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "bronxmuseum.html",
+       "left": 53.4,
+       "top": 91.53,
+       "width": 23.12,
+       "text": "bronx Museum 2017",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "acsf vitrine 2019 leo castaneda oolite.jpg",
+     "alt": "",
+     "link": "oolite-arts.html",
+     "full": true,
+     "ratio": 1.6862,
+     "frame": [
+      -259,
+      1930,
+      854
+     ],
+     "gap": 0,
+     "overlap": 1,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "oolite-arts.html",
+       "left": 56.88,
+       "top": 89.34,
+       "width": 23.12,
+       "text": "Oolite Arts 2018-19",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    }
+   ],
+   "three": {
+    "count": 6
+   }
   }
  ]
 }
