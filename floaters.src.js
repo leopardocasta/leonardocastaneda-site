@@ -80,6 +80,13 @@ function normalize(obj) {
 async function loadModel() {
   if (!MODEL) return standIn();
   try {
+    if (/\.js$/i.test(MODEL)) {             // model packed as base64 in a JS module (for hosts that can't serve .fbx/.glb)
+      const b64 = (await import(new URL(MODEL, location.href).href)).default;
+      const buf = Uint8Array.from(atob(b64), ch => ch.charCodeAt(0)).buffer;
+      const magic = new TextDecoder().decode(new Uint8Array(buf, 0, 4));
+      if (magic === 'glTF') return normalize((await new GLTFLoader().parseAsync(buf, '')).scene);
+      return normalize(new FBXLoader().parse(buf, ''));
+    }
     if (/\.fbx$/i.test(MODEL)) return normalize(await new FBXLoader().loadAsync(MODEL));
     const gltf = await new GLTFLoader().loadAsync(MODEL); return normalize(gltf.scene);
   } catch (e) { console.warn('floaters: model failed to load, using stand-in', e); return standIn(); }
