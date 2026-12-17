@@ -724,6 +724,18 @@
        "size": 18,
        "color": "#3c3c3c",
        "align": "center"
+      },
+      {
+       "type": "heading",
+       "link": "drawings.html",
+       "x": 22,
+       "w": 258,
+       "gap": 47,
+       "text": "drawings",
+       "minHeight": 31,
+       "size": 18,
+       "color": "#3c3c3c",
+       "align": "center"
       }
      ],
      "padBottom": 50
@@ -3548,6 +3560,66 @@
        "gap": 30
       }
      ]
+    }
+   ]
+  },
+  {
+   "file": "drawings.html",
+   "title": "Drawings",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 20,
+     "w": 914,
+     "gap": 55,
+     "text": "select drawings",
+     "minHeight": 58,
+     "size": 24,
+     "color": "#000000",
+     "align": "left"
+    },
+    {
+     "type": "image",
+     "src": "2022 drawing of patterned biome leo castaneda.jpg",
+     "alt": "Drawing of Patterned Biome by Leo Castañeda, 2022",
+     "x": -25,
+     "w": 945,
+     "ratio": 1.2945,
+     "gap": 110
+    },
+    {
+     "type": "text",
+     "html": "<p>Drawing of Patterned Biome, 2022</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 128,
+     "w": 648,
+     "gap": 8
+    },
+    {
+     "type": "image",
+     "src": "2013 hyper object drawing leo castaneda.jpg",
+     "alt": "Hyper Object Drawing by Leo Castañeda, 2013",
+     "x": 122,
+     "w": 652,
+     "ratio": 0.7729,
+     "gap": 90
+    },
+    {
+     "type": "text",
+     "html": "<p>Hyper Object Drawing, 2013</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 128,
+     "w": 648,
+     "gap": 8
     }
    ]
   }
