@@ -1,0 +1,104 @@
+/* leonardocastaneda.com: shared styles. Page backgrounds live in content.json. */
+@font-face {
+  font-family: "Knarf Art";
+  src: url("fonts/knarfart.woff2") format("woff2"), url("fonts/knarfart.ttf") format("truetype");
+  font-display: swap;
+}
+:root { --display: "Knarf Art", "Arial Narrow", Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { min-height: 100%; }
+body {
+  margin: 0;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 14px; line-height: 17px; color: #000;
+  --gs: 1;            /* scales vertical spacing; smaller on phones */
+  padding-bottom: 120px;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: #5BB6FF; }
+a:focus-visible { outline: 2px solid #5BB6FF; outline-offset: 3px; }
+p { margin: 0; }
+p.sp { height: 1em; }
+
+/* ---- top bar: black strip with the original lettering ---- */
+.top {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 62px; padding: 0 clamp(16px, 5.3vw, 76px);
+  background: #000;
+}
+.top a {
+  font-family: var(--display); font-size: 15px; line-height: 1; letter-spacing: .02em;
+  text-transform: uppercase; color: #fff; text-decoration: none; transition: opacity .15s;
+}
+.top nav { display: flex; align-items: center; gap: clamp(18px, 4.2vw, 64px); }
+.top a:hover, .top a[aria-current="page"] { opacity: .6; }
+
+/* ---- content column: same 930px column the original used ---- */
+.col { width: min(930px, 100% - 32px); margin: 0 auto; }
+.b {
+  position: relative;
+  margin: calc(var(--g, 0) * var(--gs) * 1px) 0 0 var(--x, 0);
+  width: var(--w, 100%);
+}
+.b.full {
+  width: 100vw; margin-left: calc(50% - 50vw); margin-right: 0;
+  margin-top: calc(var(--g, 0) * var(--gs) * 1px - var(--ov, 0) * 100vw / 1440);
+}
+figure.b { margin-right: 0; margin-bottom: 0; }
+figure.b.full { overflow: hidden; }
+figure.b > img, figure.b > a.fill > img,
+.b.video > iframe { width: 100%; height: 100%; object-fit: cover; }
+figure.b > a.fill { display: block; width: 100%; height: 100%; }
+.b.video > iframe { border: 0; display: block; }
+/* headings in Knarf Art Font: uppercase, thin, as on the original */
+.hd {
+  font-family: var(--display); font-weight: 400; line-height: 1.3;
+  text-transform: uppercase; letter-spacing: .02em; margin: 0;
+  overflow-wrap: break-word;
+}
+.hd a { color: inherit; text-decoration: none; }
+.b.heading .sub { font-size: 18px; line-height: 22px; text-align: center; margin-top: 18px; color: #000; }
+.b.panel { display: flow-root; }
+.b.panel > .b:first-child { margin-top: calc(var(--g, 0) * var(--gs) * 1px); }
+.b.text p + p { margin-top: 0; }
+.b.text a { color: var(--link, #5BB6FF); }
+
+/* labels/captions laid over images */
+.ov { position: absolute; display: block; z-index: 5; }
+.ov img { width: 100%; height: auto; }
+.ov.heading { color: inherit; text-decoration: none; }
+.ov .hd { display: block; white-space: nowrap; }
+a.ov:hover { opacity: .75; }
+
+/* home page tiles: dim slightly on hover */
+.page-index figure.b > a.fill { transition: filter .2s; }
+.page-index figure.b > a.fill:hover { filter: brightness(1.12); }
+
+/* ---- social icons pinned bottom right, as on the original ---- */
+.social {
+  position: fixed; right: 16px; bottom: 12px; z-index: 40;
+  display: flex; gap: 10px; align-items: flex-end;
+}
+.social img { height: 48px; width: auto; }
+.social a:hover { opacity: .7; }
+
+/* ---- tablets and phones: stack everything in one column ---- */
+@media (max-width: 960px) {
+  body { --gs: .5; }
+  .b:not(.full) { margin-left: 0; width: 100%; }
+  .b.heading .hd { font-size: min(var(--fs, 30px), 7vw) !important; }
+  .b.heading { min-height: 0 !important; margin-bottom: 16px; }
+  .b.panel { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 600px) {
+  .top { height: 52px; }
+  .top { padding: 0 14px; gap: 14px; }
+  .top a { font-size: 11px; white-space: nowrap; }
+  .top nav { gap: 12px; }
+  .ov.heading { left: 4% !important; width: 92% !important; }
+  .ov .hd { font-size: 12px !important; text-align: right !important;
+            white-space: normal; text-shadow: 0 0 6px rgba(0,0,0,.6); }
+  .social img { height: 36px; }
+  .b.text { font-size: 15px !important; line-height: 1.4 !important; }
+}

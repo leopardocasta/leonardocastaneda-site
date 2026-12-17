@@ -1,0 +1,3399 @@
+{
+ "nav": [
+  {
+   "label": "about",
+   "href": "about.html"
+  },
+  {
+   "label": "cv",
+   "href": "cv.html"
+  },
+  {
+   "label": "press",
+   "href": "press.html"
+  },
+  {
+   "label": "works",
+   "href": "works.html"
+  }
+ ],
+ "logo": {
+  "label": "Leo Castañeda",
+  "href": "index.html"
+ },
+ "social": [
+  {
+   "label": "Levels & Bosses on Steam",
+   "href": "https://store.steampowered.com/app/897980/Levels__Bosses/",
+   "img": "steam 2.png"
+  },
+  {
+   "label": "Instagram",
+   "href": "https://www.instagram.com/leocastaneda__/",
+   "img": "instagram.png"
+  }
+ ],
+ "pages": [
+  {
+   "file": "index.html",
+   "title": "Leo Castañeda",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "t_volumegasvoidblur3.jpg",
+    "repeat": "repeat",
+    "position": "center center",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "image",
+     "src": "2026 whitney biennial incendio igapo installation films about artists.jpg",
+     "alt": "Whitney Biennial 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "whitney-biennial.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "whitney biennial - 2026",
+       "link": "whitney-biennial.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux recall grotto artport screenshot.jpg",
+     "alt": "Camoflux Recall Grotto",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "whitney-artport.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "whitney artport - 2026",
+       "link": "whitney-artport.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 elektra machine mangrove nina gibelin souchon 09064.jpg",
+     "alt": "ELEKTRA Biennial 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "elektra-biennial.html",
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "elektra montreal - 2026",
+       "link": "elektra-biennial.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ],
+     "tile2026": true
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux world inventory gansevoort tim kovolinko.jpg",
+     "alt": "The Art of the Game 2026",
+     "full": true,
+     "ratio": 1.7122,
+     "gap": 0,
+     "link": "art-of-the-game.html",
+     "tile2026": true,
+     "overlays": [
+      {
+       "type": "heading",
+       "text": "the art of the game - 2026",
+       "link": "art-of-the-game.html",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center",
+       "left": 50.0,
+       "top": 91.0,
+       "width": 40.0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda-crop-u392147.jpg",
+     "alt": "",
+     "link": "camofluxmangrovebiome.html",
+     "full": true,
+     "ratio": 1.7122,
+     "frame": [
+      -252,
+      1933,
+      841
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "camofluxmangrovebiome.html",
+       "left": 53.89,
+       "top": 92.03,
+       "width": 26.32,
+       "text": "perez art museum miami - 2024",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "06_herramientas_locust p-crop-u9164.jpg",
+     "alt": "",
+     "link": "locust-projects.html",
+     "full": true,
+     "ratio": 1.9355,
+     "frame": [
+      -260,
+      1933,
+      761
+     ],
+     "gap": 0,
+     "cropTop": 17,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "locust-projects.html",
+       "left": 56.39,
+       "top": 92.74,
+       "width": 22.71,
+       "text": "locust projects - 2022",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "04_hek_2021_instalcropleocastaneda.jpg",
+     "alt": "",
+     "link": "hek.html",
+     "full": true,
+     "ratio": 1.4145,
+     "frame": [
+      -262,
+      2095,
+      1018
+     ],
+     "gap": 0,
+     "overlap": 61,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "hek.html",
+       "left": 59.17,
+       "top": 87.03,
+       "width": 18.68,
+       "text": "hek basel - 2021",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "02 2021 mud found.jpg",
+     "alt": "",
+     "link": "mud.html",
+     "full": true,
+     "ratio": 1.4724,
+     "frame": [
+      -262,
+      1933,
+      1087
+     ],
+     "gap": 0,
+     "cropTop": 109,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "mud.html",
+       "left": 52.92,
+       "top": 86.4,
+       "width": 23.4,
+       "text": "mud foundation - 2021",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "01 gestacion jardin.jpg",
+     "alt": "",
+     "link": "museo-la-tertulia.html",
+     "full": true,
+     "ratio": 1.3913,
+     "frame": [
+      -262,
+      1932,
+      1035
+     ],
+     "gap": 0,
+     "overlap": 74,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "museo-la-tertulia.html",
+       "left": 56.32,
+       "top": 95.27,
+       "width": 23.4,
+       "text": "museo la tertulia - 2020",
+       "size": 14,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "wolfsonian vid leo castaneda 03.jpg",
+     "alt": "",
+     "link": "wolfsonian.html",
+     "full": true,
+     "ratio": 1.3913,
+     "frame": [
+      -262,
+      1934,
+      1088
+     ],
+     "gap": 0,
+     "cropTop": 53,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "wolfsonian.html",
+       "left": 56.32,
+       "top": 95.36,
+       "width": 23.4,
+       "text": "wolfsonian museum - 2019",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda portable item crop 02 khoj new delhi gaming.jpg",
+     "alt": "",
+     "link": "khoj.html",
+     "full": true,
+     "ratio": 1.4953,
+     "frame": [
+      -262,
+      1934,
+      963
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "khoj.html",
+       "left": 54.86,
+       "top": 94.39,
+       "width": 23.61,
+       "text": "Khoj, New Delhi, india , 2015",
+       "size": 15,
+       "color": "#fefefe",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "castaneda_leo_02.jpg",
+     "alt": "",
+     "link": "vrfurnitureandsculptures.html",
+     "full": true,
+     "ratio": 1.5601,
+     "frame": [
+      -262,
+      1934,
+      1460
+     ],
+     "gap": 0,
+     "cropTop": 537,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "vrfurnitureandsculptures.html",
+       "left": 44.65,
+       "top": 93.17,
+       "width": 37.08,
+       "text": "Vr furniture and sculptures - 2013 - Present",
+       "size": 15,
+       "color": "#ffffff",
+       "align": "left"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "04 l1withbwoverlayvisor painting leo castaneda.jpg",
+     "alt": "",
+     "link": "paintings.html",
+     "full": true,
+     "ratio": 1.3953,
+     "frame": [
+      -264,
+      1936,
+      1032
+     ],
+     "gap": 1,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "paintings.html",
+       "left": 52.36,
+       "top": 89.05,
+       "width": 25.14,
+       "text": "paintings",
+       "size": 14,
+       "color": "#3c3c3c",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "vr hoodie in action irl miami leo castaneda-crop-u19694.jpg",
+     "alt": "",
+     "link": "irl-instituremiami.html",
+     "full": true,
+     "ratio": 1.4739,
+     "frame": [
+      -264,
+      1936,
+      1094
+     ],
+     "gap": 0,
+     "cropTop": 117,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "irl-instituremiami.html",
+       "left": 52.36,
+       "top": 94.37,
+       "width": 25.14,
+       "text": "irl institute Miami 2016",
+       "size": 14,
+       "color": "#3c3c3c",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "mangrove bw.jpg",
+     "alt": "",
+     "link": "video-games.html",
+     "full": true,
+     "ratio": 1.519,
+     "frame": [
+      -260,
+      1932,
+      1091
+     ],
+     "gap": 0,
+     "cropTop": 143,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "video-games.html",
+       "left": 57.57,
+       "top": 92.72,
+       "width": 17.92,
+       "text": "video games",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda level one-preview 05 (2).jpg",
+     "alt": "",
+     "link": "bronxmuseum.html",
+     "full": true,
+     "ratio": 1.5635,
+     "frame": [
+      -259,
+      1930,
+      921
+     ],
+     "gap": 2,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "bronxmuseum.html",
+       "left": 53.4,
+       "top": 91.53,
+       "width": 23.12,
+       "text": "bronx Museum 2017",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "acsf vitrine 2019 leo castaneda oolite.jpg",
+     "alt": "",
+     "link": "oolite-arts.html",
+     "full": true,
+     "ratio": 1.6862,
+     "frame": [
+      -259,
+      1930,
+      854
+     ],
+     "gap": 0,
+     "overlap": 1,
+     "overlays": [
+      {
+       "type": "heading",
+       "link": "oolite-arts.html",
+       "left": 56.88,
+       "top": 89.34,
+       "width": 23.12,
+       "text": "Oolite Arts 2018-19",
+       "size": 16,
+       "color": "#ffffff",
+       "align": "center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "about.html",
+   "title": "About",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "t_volumegasvoidblur5li.jpg",
+    "repeat": "repeat",
+    "position": "center center",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "image",
+     "src": "leocastanedaheadshotvanessadiaz.jpg",
+     "alt": "",
+     "x": 122,
+     "w": 702,
+     "ratio": 1.5,
+     "gap": 43
+    },
+    {
+     "type": "panel",
+     "color": "rgb(0, 0, 0)",
+     "x": 122,
+     "w": 701,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 21,
+       "w": 136,
+       "gap": 78,
+       "text": "Bio",
+       "minHeight": 109,
+       "size": 30,
+       "color": "#ffffff",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda (b. 1988, Colombia) is a multimedia artist and video game designer exploring Latin American Surrealism in the Digital Age. His artwork primarily takes form in episodic games and immersive installations that meld atmospheric paintings, video, mixed reality, wearables, and sculpture. Castañeda is a Knight Foundation Arts + Technology Fellow, YoungArts Artist Technology Fellow, Emergent Strategy Ideation Institute Praxis Project Fellow, Ellies Creator Award, and Harpo Foundation grantee. He is a former resident of SOMA Mexico City, Oolite Arts, and Khoj International Artists Association in New Delhi India. Castañeda has exhibited at Pérez Art Museum Miami; Bronx Museum of the Arts; Haus der elektronischen Künste Basel; Museu do Amanhã, Rio de Janeiro; Espacio ArtNexus Bogotá; Digital Museum of Digital Art; Locust Projects Miami; Children’s Museum of Manhattan; and Museo de Arte Moderno La Tertulia Colombia. His work has been featured across PBS, Rhizome, Killscreen, Vice, Hyperallergic, ArtNexus, El Pais, Spike Art Magazine, and New American Paintings. He is currently a resident at the Bakehouse Arts Complex in Miami.</p>\n<p class=\"sp\"></p>\n<p style=\"text-align:right;color:rgb(127, 127, 127)\">Photo Credit: Vanessa Diaz</p>",
+       "color": "rgb(255, 255, 255)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "x": 79,
+       "w": 556,
+       "gap": 0
+      }
+     ],
+     "padBottom": 24
+    }
+   ]
+  },
+  {
+   "file": "cv.html",
+   "title": "CV",
+   "background": {
+    "color": "#000000"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><a href=\"https://drive.google.com/file/d/1NZOLPeceGSeWvpzUGU0YX4MWFpnnGuwC/view?usp=sharing\" rel=\"noopener\" target=\"_blank\">PDF Link</a></p>\n<p class=\"sp\"></p>\n<p>LEO CASTAÑEDA</p>\n<p>Born in Cali, Colombia, 1988</p>\n<p>Lives and works in Miami, FL</p>\n<p>leocastanedastudio@gmail.com</p>\n<p>www.leonardocastaneda.com</p>\n<p class=\"sp\"></p>\n<p>EDUCATION</p>\n<p>2012-2014 Hunter College, Masters of Fine Arts, New York, NY</p>\n<p>2014 Soma Summer, Mexico City, Mexico</p>\n<p>2006-2010 Cooper Union, Bachelors of Fine Arts, New York, NY</p>\n<p>2002-2006 New World School of Arts, Miami, FL</p>\n<p class=\"sp\"></p>\n<p>SELECTED EXHIBITIONS</p>\n<p class=\"sp\"></p>\n<p>Solo</p>\n<p>2026</p>\n<p>Polymyth, Knight New Work, Curated Storefront, Akron, OH</p>\n<p>2024</p>\n<p>Field Collisions: Youngarts Technology Fellowship, FloridaSupercon, Miami Beach, FL</p>\n<p>2022</p>\n<p>Herramientas: Levels &amp; Bosses, Locust Projects, Miami, FL</p>\n<p>2021</p>\n<p>Demo(s): Levels&amp;Bosses, Tile Blush Gallery, Miami, FL</p>\n<p>2019-20</p>\n<p>Live Inventory, The Wolfsonian Museum -FIU: Art of Illumination commission, Miami, FL</p>\n<p>2017</p>\n<p>Launch Scenarios, Tete-ahh-tete.net</p>\n<p>Mechanica, collaboration with composer Molly Joyce, Garner Arts Center, Garner, NY</p>\n<p>2016</p>\n<p>Items in Varied Renders, IRL Institute, Miami, FL</p>\n<p>2012</p>\n<p>Levels and Bosses, ArtSeen Gallery, Miami, FL</p>\n<p>2011 Drawings, MRKT, Wynwood District, Miami, FL</p>\n<p>Stage(s), Flagler Arts Space, Miami, FL</p>\n<p>2010</p>\n<p>Moments in Level One, The Hall of Great Bosses and The Others, Cooper Union Great Hall Gallery and Great Hall, New York, NY,</p>\n<p>2009</p>\n<p>Levels Bosses and Items, Cooper Union Sixth Floor lobby, Foundation Building, New York, NY, in collaboration with Victor Ochoa’s Tempomemorial</p>\n<p class=\"sp\"></p>\n<p>Group:</p>\n<p>2026</p>\n<p>Upcoming:  Whitney Biennial 2026, New York, NY</p>\n<p>Upcoming:  Transfer Download: AliveNET, Nguyen Wahed Gallery, New York, NY\n     <p>Upcoming:  Potential Spaces Vol. 1, Munich, Germany<p>\n<p>2025</p>\n<p>Bienal Internacional de Arte de Antioquia y Medellín, Medellin, Colombia</p>\n<p>Bienal de Artes Mediales, Santiago, Chile</p>\n<p>Florida Prize in Contemporary Art, Orland Museum of Art, Orlando, FL</p>\n<p>Duenos del 1920x1080, Curaduria NMenos1, Bogota, Colombia</p>\n<p>Festival de la Imagen, Bogota and Manizales, Colombia</p>\n<p>2024</p>\n<p>Continuum: Museo Nacional de Arte Guatemala, Fundación Paiz, Antigua, Guatemala</p>\n<p>Poli/gráfica-Triennial, San Juan, Puerto Rico</p>\n<p>TRANSFER Download: Sea Change, Peréz Art Museum Miami, FL</p>\n<p>TONO Festival, Mexico City, Mexico</p>\n<p>2023</p>\n<p>NOVA-Supercreativity Biennial, FILE Festival, Museu do Amanhã, Rio de Janeiro, Brazil</p>\n<p>No Vacancy, Miami Beach Art in Public Places, Miami, FL</p>\n<p>Catalyst, Knight Foundation Forum, New World Symphony, Miami, FL</p>\n<p>Embodiments: Negron Pizzaro Gallery, Untitled Art Fair, Miami, FL</p>\n<p>Recursive Value,TRANSFER Gallery with Oolite Arts, Miami, FL</p>\n<p>Media Under Dystopia 4.0, Mud Foundation, Miami, FL</p>\n<p>2022</p>\n<p>Alter Gaming, FILE Festival, Sao Paulo, Brazil</p>\n<p>Apuntes Americanos, Alianza Francesa, Lima, Peru</p>\n<p>Media Under Distopia 2.0, MUD Foundation, Miami, FL</p>\n<p>2021</p>\n<p>Radical Gaming, HeK, Basel, Switzerland</p>\n<p>Bass Museum video Commission, New World Symphony, Miami, FL</p>\n<p>Game Jam Lab, Museo La Tertulia, Cali, Colombia</p>\n<p>2020</p>\n<p>Work from Home, Bass Museum, Miami, FL</p>\n<p>Vision Acuity, Clandestina + DSQ Projects, Miami, FL</p>\n<p>Time to Play: Art and Culture Center, Hollywood, FL</p>\n<p>2019</p>\n<p>Inflexão, The Wrong Biennial, SESC, Sao Paulo, Brazil</p>\n<p>Playground, Dot 51 Gallery, curated by Veronica Flom and Camilo Godoy, Miami, FL</p>\n<p>Altered States of Conciousness, curated by Claire Breukel, Oolite Arts, Miami, FL</p>\n<p>Art, Artists &amp; You, Children’s Museum of Manhattan, New York, NY</p>\n<p>2018</p>\n<p>New Art Florida, Florida Atlantic University Gallery, West Palm Beach, FL</p>\n<p>Art Nova 100, Guardian Art Center, Beijing, China</p>\n<p>Augmented Sunrise Beneath My Skin, Gru_nd, Berlin, Germany</p>\n<p>Activatar, IOS store augmented reality app, Curated by Chris Manzione, Online+ NJ</p>\n<p>Education as the Practice of Freedom, Young Arts, curated by Jasmine Wahi, Miami, FL</p>\n<p>Emergency Contacts, Placeholder Gallery, Miami, FL</p>\n<p>Between a View and a Milestone, Art Center/South Florida, Miami, FL</p>\n<p>The Big Short, Artist’s Institute, New York, NY</p>\n<p>2017</p>\n<p>The Fourth AIM Biennial, Bronx Museum of the Arts, Bronx, NY</p>\n<p>Seeing, LATE Activation and lecture, Frost Science Museum, Miami, FL</p>\n<p>Let there be Light, Espacio ArtNexus, Bogota, Colombia</p>\n<p>Visiones: Latinx Videogame Artists, Indie Grits Film Festival, curated by the Digital</p>\n<p>Museum of Digital Art, Columbia, SC.</p>\n<p>Bochinche, Collaboration with Alejandro Guzman, Faena Art, Miami, FL</p>\n<p>Coral Orgy, Borscht Film Festival, New World Center Miami, FL</p>\n<p>CTRL, The Projects, Ft. Lauderdale FL.</p>\n<p>2016 Paper Hotshots: El Museo del Barrio at Blackburn, Robert Blackburn Printshop, New York, NY</p>\n<p>Art and Technology: Alumni Exhibition, New World School of the Arts, Miami, FL</p>\n<p>The Wax in our Wings, Placeholder Gallery, Miami, FL</p>\n<p>News and Weather, Vox Populi, Philladelphia, PA</p>\n<p>Play: in collaboration with composer Molly Joyce, Art Center S/F, Miami, FL</p>\n<p>2015</p>\n<p>“Of Games III”, Khoj International Artists Association, New Delhi, India</p>\n<p>Uncanny, Curated by Helena Acosta, Reverse Art Space, Brooklyn, NY</p>\n<p>Digital Vitality, The Projects, Ft. Lauderdale FL.</p>\n<p>2014</p>\n<p>MFA Thesis Exhibition, Hunter College Galleries, New York, NY</p>\n<p>We are Not, SOMA, Mexico city, Mexico</p>\n<p>2013</p>\n<p>Superreal: Alternative Realities in Photography and Video, Museo del Barrio, NewYork,</p>\n<p>Transmediation, Stephan Stoyanov Gallery, New York, NY</p>\n<p>2012</p>\n<p>8th Annual Small Works Show, 440 Gallery, Brooklyn, NY</p>\n<p>All about Art, Frost Art Museum, Miami, FL</p>\n<p>Algo Diferént, Associated Gallery, Brooklyn, NY</p>\n<p>Universal, Video program curated by Grela Orihuela. Arte Americas, Miami, FL</p>\n<p>2011</p>\n<p>Electric Wedding, Wetheat Projects Art Basel exhibit, Miami Beach Cinematheque,</p>\n<p>Miami, FL</p>\n<p>2010</p>\n<p>Natural Selection, CGAF Gallery, Miami FL.</p>\n<p>Field of Dreams, Bruce High Quality Foundation, Prospect Park, Brooklyn, NY</p>\n<p>On Alternate Realities, Cooper Union Foundation Building, New York, NY</p>\n<p> </p>\n<p>PUBLIC TALKS</p>\n<p>2025</p>\n<p>DLD Conference with Hans Ulrich Obrist, &amp;Danielle Brathwaite-Shirley.\n     <p>Art in Games, Festival de la Imagen.</p>\n<p>2024</p>\n<p>Art of Play, Hypen Hub Salon Series - with Barbara London amp&amp;;Lynn Hughes.\n     <p>2023</p>\n<p>Inclusive Futurism in Art. Untitled Art Fair Talks - presented by Young Arts</p>\n<p>MCA Denver: How Art is Made.</p>\n<p>2022</p>\n<p>Alumni Artist Talks, Miami-Dade College</p>\n<p>2021</p>\n<p>Lightbox conference talk. (online)</p>\n<p>Killscreen talks (online)</p>\n<p>The Art of Gaming, FIU Ratcliffe Podcast: Tech Conversations - Online and Miami, FL</p>\n<p>2020</p>\n<p>Lecture on Live Inventory project,</p>\n<p>The Wolfsonian Museum - FIU, Miami, FL</p>\n<p>Lecture, Conversatorios Virtuales, Universidad Catolica de Chile, Santiago, Chile</p>\n<p>2018</p>\n<p>Local Views, Perez Art Museum, Miami, FL</p>\n<p>Art + Tech Incubator, Lecture and workshop series, The Projects, Ft. Lauderdale, FL</p>\n<p>2017</p>\n<p>Optics: Seeing, Artist talk, Frost Science Mu seum in partnership with Young Arts, Miami, FL</p>\n<p>2016</p>\n<p>Jurnid Sessions: Digiartefacto, MCAD, Miami, FL</p>\n<p>2016</p>\n<p>Artist Lecture Series, FIU Miami Beach Urban Campus , Miami, FL</p>\n<p>2013</p>\n<p>Artist Talk, Outreach Pre-college Program at Cooper Union, New York, NY</p>\n<p> </p>\n<p> </p>\n<p>PUBLICATIONS</p>\n<p>2024</p>\n<p>PBS Artloft Feature with PAMM digital initiatives</p>\n<p>Burnaway article by Alexandra Mar.</p>\n<p>2023</p>\n<p>Shift Space 3.0, Article, by Phillip Penix-Tadsen\n     <p>2021</p>\n<p>Interview, Killscreen Magazine</p>\n<p>Spike Art Magazine (Radical Gaming) feature</p>\n<p>2018</p>\n<p>Artist Profile, Rhizome.org</p>\n<p>Feature, radiance.co</p>\n<p>2017</p>\n<p>Coral Orgy, Vice, Creators Projects</p>\n<p>Feature, Let there be light exhibition, Art Nexus Magazine</p>\n<p>2016</p>\n<p>Interview, Work Untitled Magazine</p>\n<p>Interview and solo show review, Or Another Magazine + Young Arts</p>\n<p>Interview, Art and Toast Magazine,</p>\n<p>New American Paintings (Issue 123)</p>\n<p>2015</p>\n<p>Deconstructing Videogames for the Purpose of Art, Killscreen Magazine</p>\n<p>2015</p>\n<p>The best of Virtual Reality..., Creators Projects</p>\n<p>UNCANNY show review, antiutopias.com</p>\n<p>Poetics of a parallel reality Khoj Intl Artists Association editorial</p>\n<p>Realism to abstraction and back again in art and video games, Cisneros Collection editorial</p>\n<p>2013</p>\n<p>Obstrusiv Magazine, NewYork, NY</p>\n<p>2012</p>\n<p>El Vestubulo # 8, New York and San Juan, Puerto Rico</p>\n<p>Surface, Six Years Later Magazine Issue # 2</p>\n<p>2012</p>\n<p>Exhibition Review, El Nuevo Herald</p>\n<p>2011</p>\n<p>Nobodies Vol 1, Drawmore inc. for New York Comic Convention</p>\n<p> </p>\n<p> </p>\n<p>AWARDS/ RESIDENCIES</p>\n<p>Knight New Work Grant</p>\n<p>2023</p>\n<p>Young Arts Artist Technology Fellowship</p>\n<p>Vortic Prize Digital Art Untitled Art Fair</p>\n<p>Knight/USA Artists Art+Tech Fellowship</p>\n<p>Bakehouse Art Complex Resident</p>\n<p>Oolite Arts Acquisitions</p>\n<p>2022</p>\n<p>Emergent Strategy Institute Praxis Fellow</p>\n<p>2021</p>\n<p>Harpo Foundation Grant</p>\n<p>2018</p>\n<p>South Florida Cultural Consortium</p>\n<p>Miami Dade Art in Public Places</p>\n<p>Ellies Grant, Oolite Arts (also 2021)</p>\n<p>WaveMaker Grant, Locust Projects</p>\n<p>SFCC Fellowship, Miami Dade Art in Public Places</p>\n<p>2017</p>\n<p>Bronx Museum AIM Program Fellow</p>\n<p>Espinasse 31 residency, Milan, Italy</p>\n<p>2015</p>\n<p>KHOJ International Artists Association “Of Games III”, New Delhi, India</p>\n<p>2014</p>\n<p>SOMA Summer, Mexico City, Mexico</p>\n<p>Hunter College Cisneros Scholarship for SOMA Summer</p>\n<p>2010</p>\n<p>Irving and Arlene Tashlick Scholarship at the Cooper Union</p>\n<p>2010</p>\n<p>Utrecht Art Competition, Grand Prize</p>\n<p>2006</p>\n<p>Young Arts Foundation Silver Winner</p>\n<p> </p>\n<p>SELECTED WORK EXPERIENCE</p>\n<p>2019-23 Adjunct Professor, 3d animation, New World School of the Arts, Miami, FL</p>\n<p>2017-19 Visiting Instructor, 3d Animation,Florida</p>\n<p>International University, Miami, FL</p>\n<p>2016-17 Lecturer in Dual Enrollment 3-D and 2-D Design and Architecture Senior High, Miami, FL</p>\n<p>2014 Public Programming Fellow, Gego and Gerd Leufert: A Dialogue, in partnership with MoMA curator Geanine Gutierrez Guimaraes, Hunter College Art Galleries, New York, NY</p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p> </p>\n</p></p></p></p></p></p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "linkColor": "rgb(255, 255, 255)",
+     "x": 37,
+     "w": 782,
+     "gap": 21
+    }
+   ],
+   "cvPdf": "https://drive.google.com/file/d/1NZOLPeceGSeWvpzUGU0YX4MWFpnnGuwC/view?usp=sharing"
+  },
+  {
+   "file": "press.html",
+   "title": "Press",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "l1 panorama 2023 darker for background.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "scroll"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 23,
+     "w": 472,
+     "gap": 54,
+     "text": "SELECTED PRESS:",
+     "minHeight": 76,
+     "size": 30,
+     "color": "#fefefe",
+     "align": "left"
+    },
+    {
+     "type": "text",
+     "html": "<p>“Interrogating the core of interaction” — <a href=\"https://killscreen.com/leo-castaneda/\" rel=\"noopener\" target=\"_blank\">Killscreen Magazine</a></p>\n<p class=\"sp\"></p>\n<p>“A philosophical manifestation of the virtual” — <a href=\"https://rhizome.org/editorial/2018/may/01/artist-profile-leo-castaneda-1/\" rel=\"noopener\" target=\"_blank\">Rhizome</a></p>\n<p class=\"sp\"></p>\n<p>“Breaking the limitations of analog and digital media” – <a href=\"https://www.youtube.com/watch?v=_pLiWYWpBfI\" rel=\"noopener\" target=\"_blank\">Xencelabs Lightbox Expo</a></p>\n<p class=\"sp\"></p>\n<p>“Calls into question the concept of antagonism that defines traditional video games” - <a href=\"https://global-uploads.webflow.com/5a3b8af6706df50001a2fbf2/60b77ed72774afd4d3911628_PM_HEK_RadicalGaming%2BArtistList_EN.pdf\" rel=\"noopener\" target=\"_blank\">Radical Gaming: Haus der Elektronischen Künste </a>Basel, Switzerland.</p>\n<p class=\"sp\"></p>\n<p>\"Reimaginando los tropos binarios de los juegos de antagonismo y las estructuras jerárquicas de poder” –  <a href=\"https://gameartopia.omeka.net/items/browse?advanced%5B0%5D%5Belement_id%5D=41&amp;advanced%5B0%5D%5Btype%5D=is+exactly&amp;advanced%5B0%5D%5Bterms%5D=Levels%26Bosses+es+un+juego+de+aventuras+transmedia+que+explora+mundos+neo-primordiales+en+los+que+todos+los+paisajes%2C+la+tecnolog%C3%ADa+y+los+seres+est%C3%A1n+interconectados+de+forma+identificable.+Juegas+como+The-Other%2C+un+cyborg+posthumano+en+una+b%C3%BAsqueda+para+comprender+su+impacto+en+los+biomas+que+le+rodean+tras+emerger+de+una+explosi%C3%B3n+catacl%C3%ADsmica.+A+medida+que+la+destrucci%C3%B3n+prevalece%2C+descubre+vibrantes+espectros+de+observaci%C3%B3n+y+t%C3%A9cnicas+de+comunicaci%C3%B3n+para+dar+forma+a+las+condiciones+de+transformaci%C3%B3n+a+trav%C3%A9s+de+Levels%26Bosses.+Reimaginando+los+tropos+binarios+de+los+juegos+de+antagonismo+y+las+estructuras+jer%C3%A1rquicas+de+poder%2C+Levels%26Bosses+da+al+p%C3%BAblico+la+posibilidad+de+elegir+en+la+interacci%C3%B3n+hacia+futuros+m%C3%A1s+sostenibles\" rel=\"noopener\" target=\"_blank\">Archivo de GameArt Iberoamericana</a></p>\n<p class=\"sp\"></p>\n<p>“[Brings] the environment of the gamer into the exhibition space, complete with custom-made chairs, controllers, wallpaper, lamps, and even painting” – <a href=\"https://slimetech.org/news/radical-gaming-at-spike-art-magazine-70-web-3\" rel=\"noopener\" target=\"_blank\">Spike Art Magazine</a></p>\n<p class=\"sp\"></p>\n<p>“A monolithic portal between the real and the virtual.” – <a href=\"https://www.vice.com/en/article/9annp5/immerse-yourself-in-future-worlds-at-reverse\" rel=\"noopener\" target=\"_blank\">Vice</a></p>\n<p class=\"sp\"></p>\n<p>“Redefining the parameters of active art viewership for the digital age” — <a href=\"https://www.shiftspace.pub/issue-3/questioning-binaries-subverting-conventions-phillip-penix-tadsen-on-leo-castaneda\" rel=\"noopener\" target=\"_blank\">Phillip Penix-Tadsen, ShiftSpace.pub</a></p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "linkColor": "rgb(84, 255, 91)",
+     "x": 59,
+     "w": 726,
+     "gap": 43
+    },
+    {
+     "type": "heading",
+     "text": "whitney biennial 2026:",
+     "size": 30,
+     "color": "#fefefe",
+     "align": "left",
+     "x": 23,
+     "w": 700,
+     "gap": 110,
+     "dec17": true
+    },
+    {
+     "type": "text",
+     "html": "<p>ARTnews: <a href=\"https://www.artnews.com/art-news/artists/video-game-leo-castaneda-2026-whitney-biennial-1234775440/\" target=\"_blank\" rel=\"noopener\">The 2026 Whitney Biennial Includes a Video Game Designed by Leo Castañeda You Can Play At Home</a></p>\n<p class=\"sp\"></p>\n<p>Gamescenes: <a href=\"https://www.gamescenes.org/play-itself-or-leo-castaneda-at-the-whitney-biennial-2026/\" target=\"_blank\" rel=\"noopener\">Game Art: 'Play Itself' or Leo Castañeda at the Whitney Biennial 2026</a></p>\n<p class=\"sp\"></p>\n<p>The Overview: <a href=\"https://www.theoverview.art/leo-castaneda-whitney-feature/\" target=\"_blank\" rel=\"noopener\">From His Grandmother's Studio to the Whitney: Leo Castañeda Builds Worlds You Can't Conquer</a></p>\n<p class=\"sp\"></p>\n<p>Surface: <a href=\"https://www.surfacemag.com/articles/whitney-biennial-2026-video-game/\" target=\"_blank\" rel=\"noopener\">You Can Play Leo Castañeda's Whitney Biennial 2026 Video Game at Home</a></p>\n<p class=\"sp\"></p>\n<p>Apollo: <a href=\"https://apollo-magazine.com/whitney-biennial-2026-review/\" target=\"_blank\" rel=\"noopener\">'The best work is chronically online': at the Whitney Biennial</a></p>\n<p class=\"sp\"></p>\n<p>Artforum: <a href=\"https://www.artforum.com/columns/whitney-biennial-2026-review-harmon-siegel-1234749145/\" target=\"_blank\" rel=\"noopener\">Whitney Biennial 2026 review, by Harmon Siegel</a></p>\n<p class=\"sp\"></p>\n<p>Time Out New York: <a href=\"https://www.timeout.com/newyork/news/the-2026-whitney-biennial-asks-big-questions-about-how-we-live-now-030326\" target=\"_blank\" rel=\"noopener\">The 2026 Whitney Biennial asks big questions about how we live now</a></p>\n<p class=\"sp\"></p>\n<p>Hypebeast: <a href=\"https://hypebeast.com/2026/3/whitney-biennial-2026-announcement-new-york\" target=\"_blank\" rel=\"noopener\">The 2026 Whitney Biennial Courts Chaos and That's a Good Thing</a></p>\n<p class=\"sp\"></p>\n<p>Whitewall: <a href=\"https://whitewall.art/art/your-first-look-at-the-2026-whitney-biennial/\" target=\"_blank\" rel=\"noopener\">Your First Look at the 2026 Whitney Biennial</a></p>\n<p class=\"sp\"></p>\n<p>Artnet: <a href=\"https://news.artnet.com/art-world/whitney-biennial-2026-pictures-2750796\" target=\"_blank\" rel=\"noopener\">Here's All the Art in the 2026 Whitney Biennial</a></p>\n<p class=\"sp\"></p>\n<p>Arte al Día: <a href=\"https://www.artealdia.com/News/CULTIVATING-A-VIRTUAL-GARDEN-LEO-CASTANEDA-S-NEW-INTERACTIVE-DIGITAL-WORK\" target=\"_blank\" rel=\"noopener\">Cultivating a Virtual Garden: Leo Castañeda's New Interactive Digital Work</a></p>\n<p class=\"sp\"></p>\n<p>Arte al Día: <a href=\"https://www.artealdia.com/News/WHITNEY-BIENNIAL-2026-LATIN-AMERICAN-IMAGINARIES-IN-A-TIME-OF-TRANSITION\" target=\"_blank\" rel=\"noopener\">Whitney Biennial 2026: Latin American Imaginaries in a Time of Transition</a></p>\n<p class=\"sp\"></p>\n<p>Kill Screen: <a href=\"https://www.killscreen.com/whitney-biennial-camoflux-recall-grotto/\" target=\"_blank\" rel=\"noopener\">A Whitney Biennial artwork is a game you play from home</a></p>\n<p class=\"sp\"></p>\n<p>Artdaily: <a href=\"https://artdaily.com/news/193536/Leo-Casta-eda-s-digital-work-commissioned-for-the-2026-Whitney-Biennial-launches-on-whitney-org\" target=\"_blank\" rel=\"noopener\">Leo Castañeda's digital work commissioned for the 2026 Whitney Biennial launches on whitney.org</a></p>\n<p class=\"sp\"></p>\n<p>Hyperallergic: <a href=\"https://hyperallergic.com/these-are-the-artists-in-the-2026-whitney-biennial/\" target=\"_blank\" rel=\"noopener\">These Are the Artists in the 2026 Whitney Biennial</a></p>\n<p class=\"sp\"></p>\n<p>Artnet: <a href=\"https://news.artnet.com/art-world/2026-whitney-biennial-line-up-2729835\" target=\"_blank\" rel=\"noopener\">The 2026 Whitney Biennial Reveals Its 56 Participating Artists and Collectives</a></p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "linkColor": "rgb(84, 255, 91)",
+     "x": 59,
+     "w": 726,
+     "gap": 40,
+     "dec17": true
+    },
+    {
+     "type": "heading",
+     "text": "more 2026 press:",
+     "size": 30,
+     "color": "#fefefe",
+     "align": "left",
+     "x": 23,
+     "w": 700,
+     "gap": 110,
+     "dec17": true
+    },
+    {
+     "type": "text",
+     "html": "<p>Kill Screen: <a href=\"https://www.killscreen.com/camoflux-artifacts-fredric-snitzer/\" target=\"_blank\" rel=\"noopener\">Camoflux: Artifacts shows the making of a game world</a></p>\n<p class=\"sp\"></p>\n<p>Hyperallergic: <a href=\"https://hyperallergic.com/miami-through-the-gta-vi-looking-glass/\" target=\"_blank\" rel=\"noopener\">Miami Through the GTA VI Looking-Glass, a conversation with misael soto and Leo Castañeda</a></p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "linkColor": "rgb(84, 255, 91)",
+     "x": 59,
+     "w": 726,
+     "gap": 40,
+     "dec17": true
+    }
+   ]
+  },
+  {
+   "file": "works.html",
+   "title": "Works",
+   "background": {
+    "color": "#000000",
+    "image": "beanbagdesign02 bottom 1980 leo castaneda texture.jpg",
+    "repeat": "no-repeat",
+    "position": "center top",
+    "attachment": "scroll",
+    "size": "cover"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(241, 239, 221)",
+     "x": 322,
+     "w": 287,
+     "gap": 84,
+     "children": [
+      {
+       "type": "heading",
+       "x": 68,
+       "w": 151,
+       "gap": 14,
+       "text": "works",
+       "minHeight": 37,
+       "size": 25,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "heading",
+       "link": "vrfurnitureandsculptures.html",
+       "x": 22,
+       "w": 265,
+       "gap": 98,
+       "text": "Vr furniture and sculptures",
+       "minHeight": 44,
+       "size": 19,
+       "color": "#3c3c3c",
+       "align": "center"
+      },
+      {
+       "type": "heading",
+       "link": "video-games.html",
+       "x": 22,
+       "w": 258,
+       "gap": 53,
+       "text": "video games",
+       "minHeight": 31,
+       "size": 19,
+       "color": "#3c3c3c",
+       "align": "center"
+      },
+      {
+       "type": "heading",
+       "link": "paintings.html",
+       "x": 22,
+       "w": 258,
+       "gap": 47,
+       "text": "paintings",
+       "minHeight": 31,
+       "size": 18,
+       "color": "#3c3c3c",
+       "align": "center"
+      }
+     ],
+     "padBottom": 50
+    }
+   ]
+  },
+  {
+   "file": "camofluxmangrovebiome.html",
+   "title": "CamofluxMangroveBiome",
+   "background": {
+    "color": "#000000",
+    "image": "screenshot 2022-09-19 at 12-24-39 locust projects exhibit - google drive.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 183,
+       "w": 507,
+       "gap": 54,
+       "text": "Camoflux mangrove biome",
+       "sub": "Three-channel ultra high definition video installation, Perez Art Museum Miami, 2024",
+       "minHeight": 265,
+       "size": 30,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "text",
+       "html": "<p>Pérez Art Museum Miami (PAMM) is pleased to announce Sea Change, an immersive exhibition reflecting on the acceleration of changes across climate, culture, and time. Featuring a diverse array of artworks, ranging from Leo Castañeda’s sentient landscapes to Lorna Mills' animated GIF collages, Sea Change presents an international selection of time-based media artists alongside five new commissions from Miami and its regional neighbors. Each piece echoes the exhibition's central theme: the interconnectedness of the virtual and the natural world. Selections from the exhibition will be available for global audiences via PAMMTV—the first-of-its-kind streaming service that delivers video art from PAMM to viewers at home.</p>\n<p class=\"sp\"></p>\n<p>Sea Change threads together themes of artificial intelligence, simulation technology, and identity to understand the precarious position of seismic change that comes to society, culture, and the human condition. The survey includes a variety of aesthetic styles and formats such as generative art, animated GIFs, video games, 3D experimental films, and virtual reality—a “download” of how artists critically engage with technology in the studio. Participating artists include LaTurbo Avedon, Alfredo Salazar-Caro, Leo Castañeda, Fabiola LaRios, Cassie McQuater, Lorna Mills, Harvey Moon, Eva Papamargariti, Rodell Warner, Rick Silva, and Nicolas Sassoon.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "x": 183,
+       "w": 507,
+       "gap": 0
+      }
+     ],
+     "padBottom": 0
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3235,
+     "frame": [
+      -94,
+      1632,
+      1088
+     ],
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/0SdjXKLE9yY",
+     "full": true,
+     "ratio": 2.063,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda maloca interior s-crop-u335264.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3521,
+     "frame": [
+      -94,
+      1632,
+      1065
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda rock exterior2 s.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3211,
+     "frame": [
+      -105,
+      1636,
+      1090
+     ],
+     "gap": 0,
+     "overlap": 243
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda rock exterior s.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3926,
+     "frame": [
+      -105,
+      1620,
+      1080
+     ],
+     "gap": 0,
+     "cropTop": 46
+    },
+    {
+     "type": "image",
+     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda mangrove alcove s.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3199,
+     "frame": [
+      -121,
+      1636,
+      1091
+     ],
+     "gap": 1
+    },
+    {
+     "type": "image",
+     "src": "02 mangrove biome leo castaneda single channel leo castaneda levels and bosses camoflux mangrov-crop-u335277.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.9972,
+     "frame": [
+      -121,
+      1683,
+      721
+     ],
+     "gap": 0
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -72,
+     "w": 920,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 85,
+       "w": 466,
+       "gap": 160,
+       "text": "credits",
+       "minHeight": 124,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda: Artist, 3d modeler, Animator</p>\n<p>Jaime Soto Kure: Programmer</p>\n<p>Victor Gamboa: Sound Designer, Composer</p>\n<p class=\"sp\"></p>\n<p>Photos by Karli Evans</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "x": 158,
+       "w": 572,
+       "gap": 0
+      }
+     ],
+     "padBottom": 82
+    }
+   ]
+  },
+  {
+   "file": "locust-projects.html",
+   "title": "Locust Projects",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "bw sym square small.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 183,
+       "w": 507,
+       "gap": 54,
+       "text": "herramientas: levels + Bosses",
+       "sub": "Transmedia gaming installation<br>Locust Projects, Miami, FL<br>Sept-Nov 2022",
+       "minHeight": 289,
+       "size": 30,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "text",
+       "html": "<p>Locust Projects presents Herramientas (Levels &amp; Bosses), a transmedia gaming prototype by Miami-based multimedia artist Leo Castañeda with <a href=\"http://www.otroinventar.io\" rel=\"noopener\" target=\"_blank\">Otro Inventario.</a> The immersive installation at Locust Projects invites visitors to play the videogame's prologue, premiered in an environment that echoes the development of game itself and traces the evolution of the game through oil paintings by the artist, virtual reality experiences, sculptural gaming furniture, immersive video, wall drawings, and more.</p>\n<p class=\"sp\"></p>\n<p>Photos by Zack Balber.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "linkColor": "rgb(91, 182, 255)",
+       "x": 183,
+       "w": 507,
+       "gap": 0
+      }
+     ],
+     "padBottom": 0
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8739_final crop.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.5287,
+     "frame": [
+      -247,
+      1910,
+      942
+     ],
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/DU6TYUhoqRE",
+     "full": true,
+     "ratio": 2.063,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8714_final crop.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4953,
+     "frame": [
+      -237,
+      1899,
+      963
+     ],
+     "gap": 0,
+     "overlap": 33
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8646_final crop.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4907,
+     "frame": [
+      -237,
+      1899,
+      966
+     ],
+     "gap": 0,
+     "overlap": 121
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8773_final crop.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4861,
+     "frame": [
+      -237,
+      1899,
+      969
+     ],
+     "gap": 0,
+     "overlap": 126
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8846_final crop.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4545,
+     "frame": [
+      -237,
+      1898,
+      990
+     ],
+     "gap": 0,
+     "overlap": 47
+    },
+    {
+     "type": "image",
+     "src": "leocastaneda_zeb8883_final.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.1383,
+     "frame": [
+      -237,
+      1897,
+      1265
+     ],
+     "gap": 0,
+     "overlap": 1
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/KHnniXY52E8",
+     "full": true,
+     "ratio": 1.3981,
+     "gap": 1
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 3,
+     "w": 920,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 40,
+       "w": 466,
+       "gap": 30,
+       "text": "press release",
+       "minHeight": 124,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p><a href=\"https://www.locustprojects.org/uploads/file/gallery-notes/leo-castaneda-gallery-notes(1).pdf\" rel=\"noopener\" target=\"_blank\">The Herramientas exhibition at Locust Projects</a> represents the next stage in the multi-year Levels &amp; Bosses game development project originated by Castañeda, and serves as the launch of a new fine-art video game studio, Otro Inventario, the first of its kind in Miami.</p>\n<p class=\"sp\"></p>\n<p>Castañeda, and the team at Otro Inventario have developed in Levels &amp; Bosses, a groundbreaking video game that upends traditional archetypes of game “bosses/adversaries” while players explore nonlinear, science-fiction-inspired levels with a broad range of interdependent abilities, such as camouflage, vibrational touch terraforming, and laser communication. To those that know and understand gaming and game terminology, this expands the lineage of independent games revolutionizing the industry.</p>\n<p class=\"sp\"></p>\n<p>Leo's proposal was selected from our anual Open Call for the Main Gallery by a panel of past exhibiting artists including Shikeith, Juana Valdes, and Aldeide Delgado, the founder and director of Women Photographers International Archive (WOPHA) coordinated by Locust Projects' Co-founding artist, Elizabeth Withstandley.</p>\n<p class=\"sp\"></p>\n<p>Levels &amp; Bosses is made possible, in part, with support from Oolite Arts’ Ellies Creator Awards in 2018 and 2021; Emergent Strategy Ideation Institute’s Praxis Projects in 2022; The Harpo Foundation in 2021; and a Locust Projects Wavemaker Grant in 2018. The artist and Otro Inventario wish to thank ICA Miami, MUD Foundation, and Studio Shell for their support of Herramientas (Levels &amp; Bosses).</p>\n<p class=\"sp\"></p>\n<p>Otro Inventario is an arthouse video game studio that uses principles of sustainability and interdependence to expand interaction and worldbuilding possibilities in video games and gaming communities. Otro Inventario is built by:</p>\n<p class=\"sp\"></p>\n<p>Leo Castañeda | Co-Founder, Game &amp; Art Director</p>\n<p>Lauren Monzón | Co-Founder, Game Designer, Lead Producer</p>\n<p>Daniel Sabio (The Glad Scientist) | Lead Software Engineer</p>\n<p>Jaime Soto Kure | Associate Programmer</p>\n<p>Gwen Lofman | Original Programming</p>\n<p>Victor Gamboa | Sound Designer</p>\n<p>Trngs | Soundtrack</p>\n<p>JD SWIFT - 12:21 and 25:36 courtesy of Psychic Liberation</p>\n<p>Irene Rodriguez | Vocals in Sound Effects</p>\n<p>Juli Castañeda/Feedock | Wearables</p>\n<p>Eric Cloutier | Furniture Fabrication</p>\n<p>Noah Garcia | Web Designer</p>\n<p>Edny Jean-Joseph | Graphic Design Consultant</p>\n<p>Brittany Ballinger | Graphic Design Consultant</p>\n<p>Sabrina Linares | Production Technician</p>\n<p>Milly Cohen | Production Technician</p>\n<p>Reinier Gamboa | Mural Support</p>\n<p>Advisors: Liliana Patiño. Levy Castañeda, Diego Berta (Magic Leap), Daniel Humberto Ocariz (Marcum LLP), Sage Crump (Emergent Strategy Ideation Institute)</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "rgb(91, 182, 255)",
+       "x": 158,
+       "w": 572,
+       "gap": 0
+      },
+      {
+       "type": "heading",
+       "x": 40,
+       "w": 466,
+       "gap": 0,
+       "text": "credits",
+       "minHeight": 124,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      }
+     ],
+     "padBottom": 82
+    }
+   ]
+  },
+  {
+   "file": "hek.html",
+   "title": "HEK",
+   "background": {
+    "color": "#000000"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 62,
+     "w": 793,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 75,
+       "w": 651,
+       "gap": 78,
+       "text": "Levels and Bosses Game booth Prototype",
+       "minHeight": 252,
+       "size": 30,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "text",
+       "html": "<p>Multimedia gaming exhibition</p>\n<p>Part of the exhibition: <span style=\"font-weight:700;font-style:italic\">Radical Gaming</span></p>\n<p>Haus der Elektronischen Künste, Basel</p>\n<p>Sept-Nov 2021</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 30,
+       "align": "center",
+       "lineHeight": 36,
+       "x": 6,
+       "w": 787,
+       "gap": 0
+      },
+      {
+       "type": "text",
+       "html": "<p style=\"font-size:18px;line-height:22px\">\"The international group exhibition Radical Gaming presents a selection of artists who investigate the structures, technologies and aesthetics of a global gaming industry. Their works are characterised by a particularly unconventional approach to employing the immersion and interaction inherent to video games, whose common narratives and stereotypes they subversively undermine.</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Artists: Danielle Brathwaite-Shirley, Leo Castañeda, Sara Culmann, Debbie Ding, Keiken, Lawrence Lek, Mikhail Maksimov, Cassie McQuater, Sahej Rahal, Nicole Ruggiero, Jacolby Satterwhite, Eddo Stern, Theo Triantafyllidis, Miyö Van Stenis, Lu Yang \"</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Curated by Boris Magrini.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 30,
+       "align": "left",
+       "x": 147,
+       "w": 507,
+       "gap": 0
+      }
+     ],
+     "padBottom": 0
+    },
+    {
+     "type": "image",
+     "src": "04_hek_2021_instal.jpg",
+     "alt": "",
+     "link": "hek.html",
+     "full": true,
+     "ratio": 1.1374,
+     "frame": [
+      -237,
+      1899,
+      1266
+     ],
+     "gap": 0
+    },
+    {
+     "type": "text",
+     "html": "<p>For my contribution I showed ongoing exhibition series exploring tools and prototyping gameplay mechanics for Levels &amp; Bosses. This transmedia setup featured a demo of Levels &amp; Bosses, a trailer, a painting and three gaming chairs with interchangeable slip covers. Photo: Franz Wamhof</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 909,
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://player.vimeo.com/video/606600533",
+     "full": true,
+     "ratio": 1.6667,
+     "gap": 47
+    },
+    {
+     "type": "text",
+     "html": "<p>Behind the scenes of the full exhibition.</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 5
+    },
+    {
+     "type": "video",
+     "src": "https://player.vimeo.com/video/554561247",
+     "full": true,
+     "ratio": 1.6552,
+     "gap": 42
+    },
+    {
+     "type": "text",
+     "html": "<p>Experiential trailer # 3, Unreal Engine 4</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 4
+    },
+    {
+     "type": "image",
+     "src": "otroinventariolevelsandbosses2021800p.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3358,
+     "frame": [
+      -247,
+      1916,
+      1078
+     ],
+     "gap": 114
+    },
+    {
+     "type": "text",
+     "html": "<p>BW Biome: Showcasing an environment where all landscapes technology and beings are interconnected, as well as future states of camouflage in the player character. Influenced by camouflage of poision dart frogs, Caraja Indigenous sculpture from the Amazon, and Dazzle Cammo.</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": -19,
+     "w": 986,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "04 l1withbwoverlayvisor painting leo castaneda.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.2743,
+     "frame": [
+      -237,
+      1899,
+      1130
+     ],
+     "gap": 30
+    },
+    {
+     "type": "text",
+     "html": "<p>\"BW Visor\" Oil and acrylic on canvas. 84x50 inches.</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 4
+    },
+    {
+     "type": "video",
+     "src": "https://player.vimeo.com/video/591350982",
+     "full": true,
+     "ratio": 1.6552,
+     "gap": 16
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -161,
+     "w": 1189,
+     "gap": 4,
+     "children": [
+      {
+       "type": "text",
+       "html": "<p>2021 Prototype demo Levels &amp; Bosses. Level One abridged. Walk-through. Unreal Engine 4.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "x": 174,
+       "w": 765,
+       "gap": 4
+      },
+      {
+       "type": "heading",
+       "x": 236,
+       "w": 552,
+       "gap": 89,
+       "text": "credits",
+       "minHeight": 74,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p>Made possible, in part, with support from Oolite Arts’ Ellies Creator Awards in 2018 and and a Locust Projects Wavemaker Grant in 2018.</p>\n<p class=\"sp\"></p>\n<p>Leo Castañeda | Game Director, Set designer, virtual sculptor, painter</p>\n<p>Lauren Monzón | Lead Producer</p>\n<p>Jaime Soto Kure | Lead Programmer</p>\n<p>Gwen Lofman | Original Programming</p>\n<p>Victor Gamboa | Sound Designer</p>\n<p>Victor Gamboa and Giovanni Caldas | Soundtrack</p>\n<p class=\"sp\"></p>\n<p>Thanks to the team at HEK for your incredible support in bringing the exhibition to life.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "x": 309,
+       "w": 572,
+       "gap": 17
+      },
+      {
+       "type": "heading",
+       "x": 236,
+       "w": 552,
+       "gap": 44,
+       "text": "Press RElease",
+       "minHeight": 74,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p>The international group exhibition Radical Gaming presents a selection of artists who investigate the structures, technologies and aesthetics of a global gaming industry. Their works are characterised by a particularly unconventional approach to employing the immersion and interaction inherent to video games, whose common narratives and stereotypes they subversively undermine. This new generation of artists use contemporary game programming technologies to create virtual and augmented reality experiences, immersive environments, interactive stories and multimedia installations. By appropriating the medium for their artistic practice, they create alternative perspectives on identity construction, gender issues and social change. Their refusal to abide by the commercial and recreational logic of video games, sets the scene for their progressive, uncompromising, and thought-provoking works.</p>\n<p class=\"sp\"></p>\n<p>Once considered no more than adolescent entertainment, video games have evolved to play a major role in the world’s cultural production and engage all ages and social classes. While the commercial production of video games has multiplied, so has the development of indie games, which offer innovative approaches both in terms of content and formal design. Artists have also been experimenting with the medium, and what is often described as 'Game art' has flourished for several decades now. Still today, many artists continue to produce works that make use of the mechanics of video games, with a peculiar artistic quality that makes them unique compared to both conventional and alternative video games.</p>\n<p class=\"sp\"></p>\n<p>The exhibition Radical Gaming presents recent works created by artists who employ video game media to point out a new trend that diverges as much from pioneer ‘Game art’ as it does from conventional video games. What distinguishes artists who involve video game practices today? Undoubtedly, the works assembled here are characterised by their intentional and reflective use of the interactivity and immersion inherent to video games. Their artists invite viewers to take an active part in the work’s actualisation, as opposed to other 'Game art' where the public experience the artists’ audio-visual installations and performances. Interactivity is not only a playful component but is conceived as an element that contributes to conveying the artist’s idea. These works certainly differ from traditional video games in their desire to provoke a speculative reflection rather than simply provide entertainment, as their themes often involve political and ecological issues and very often question stereotypes linked to social or gender affiliations. These content-related ambitions come close to those of indie video games, however, the exhibition’s art works are distinguished by a third feature: They are the result of the assimilation of recent artistic strategies, and above all influenced by the so-called post-digital aesthetics of the second decade of the 21st century. The artists from this new generation of 'Game art' not only make formal choices regarding the virtual universe of their works, but also regarding their contextual installation in the exhibition space. The experience of these digital works often permeates real space to accompany the viewer’s transition between the real and the virtual. Contrary to the use of conventional formal solutions that marked the beginnings of digital art, the artists of this new generation are able to develop a specific and personal language that remains consistent with the virtual world they have created.</p>\n<p class=\"sp\"></p>\n<p>While all the international artists participating in the exhibition Radical Gaming have today’s global digital culture in common, they represent a striking variety of cultural backgrounds. Many voices still consider gaming to be a purely recreational and escapist activity. However, the exhibition bears witness to the existence of a gaming production that thwarts this prejudice, as its artists counter both traditional narratives and aesthetic forms by inviting us to immerse ourselves in unusual, provocative and always compelling experiences. The exhibition will be accompanied by the publication of a comprehensive catalogue that documents the works on view and features current scientific contributions, including an essay on Game art by art historian Stefan Schwingeler, an essay on emotional aspects of the user experience by cognitive psychologist Elisa Mekler, and a text on game mechanics and immersion by designers and researchers Beat Suter and René Bauer. An extensive programme of events and educational activities is also planned.</p>\n<p class=\"sp\"></p>\n<p>Artists: Danielle Brathwaite-Shirley, Leo Castañeda, Sara Culmann, Debbie Ding, Keiken, Lawrence Lek, Mikhail Maksimov, Cassie McQuater, Sahej Rahal, Nicole Ruggiero, Jacolby Satterwhite, Eddo Stern, Theo Triantafyllidis, Miyö Van Stenis, Lu Yang Curated by Boris Magrini</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "x": 129,
+       "w": 979,
+       "gap": 34
+      }
+     ],
+     "padBottom": 160
+    }
+   ]
+  },
+  {
+   "file": "mud.html",
+   "title": "MUD",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "beanbagdesign02 bottom 1980 leo castaneda texture.jpg",
+    "repeat": "repeat-y",
+    "position": "center top",
+    "attachment": "scroll"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 32,
+     "w": 854,
+     "gap": 8,
+     "children": [
+      {
+       "type": "heading",
+       "x": 226,
+       "w": 401,
+       "gap": 49,
+       "text": "Intensity Testing",
+       "minHeight": 36,
+       "size": 30,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "text",
+       "html": "<p><a href=\"http://mud.foundation\" target=\"_blank\" rel=\"noopener\">MUD Foundation</a>, Miami, FL</p>\n<p>Virtual environment, video game, wallpaper, drawings</p>\n<p>2021</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">In a<a href=\"https://onland.io/ww3Njtv/leo-castaneda-intensity-testing-metaverse\" target=\"_blank\" rel=\"noopener\"> virtual environment</a>, a set of drone-like beings analyze and manipulate an organic mass-like entity. Testing modes of interaction through varying intensities of light and touch, the drones train to interact with a section of a sentient world whose material properties are uncertain, shifting between liquid, solid, and gas states.</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">Drawings relating to the process and environment accompany a wallpaper that serves as a simulated U.I. for future or alternate world technology where landscapes, living beings and machines are interchangeable and interconnected. Images of perhaps an inventory or interface around or inside the entities.</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">A micro-scene from the expanded video-game experience Levels &amp; Bosses.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 30,
+       "align": "center",
+       "lineHeight": 36,
+       "linkColor": "rgb(91, 182, 255)",
+       "x": 182,
+       "w": 488,
+       "gap": 38
+      }
+     ],
+     "padBottom": 0
+    },
+    {
+     "type": "image",
+     "src": "02 2021 mud found.jpg",
+     "alt": "",
+     "link": "mud.html",
+     "full": true,
+     "ratio": 1.3211,
+     "frame": [
+      -237,
+      1899,
+      1090
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "highresscreenshot003861899x946.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.5222,
+     "frame": [
+      -237,
+      1899,
+      946
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "_dsf8779.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.1374,
+     "frame": [
+      -237,
+      1899,
+      1266
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "_dsf8771.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.1374,
+     "frame": [
+      -237,
+      1899,
+      1266
+     ],
+     "gap": 0,
+     "overlap": 1
+    }
+   ]
+  },
+  {
+   "file": "museo-la-tertulia.html",
+   "title": "Museo La Tertulia",
+   "background": {
+    "color": "#65FF4E"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 160,
+     "w": 614,
+     "gap": 73,
+     "text": "gestacion: Jardin oculto",
+     "minHeight": 104,
+     "size": 30,
+     "color": "#000000",
+     "align": "center"
+    },
+    {
+     "type": "text",
+     "html": "<p>Video game, 2020</p>\n<p>Museo La Tertulia, Cali, Colombia</p>\n<p><a href=\"https://levelsandbosses.itch.io/jardin-oculto\" target=\"_blank\" rel=\"noopener\">itch.io</a></p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">Premio en arte, Museo La Tertulia Game Jam Lab, Cali, Colombia. A game that will re-integrate into Levels-&amp;-Bosses where players use sustainable resources to feed sculptural seeds and grow liminal entities plus their surrounding environment. As a drone, maintain a mutualistic balance between the external and internal growth, with water, light and nurturing so that the environment flourishes. Made through the Museo La Tertulia (Cali, Colombia) in collaboration with programmer Jaime Soto Kure, musician/artist Victor Gamboa, and vocalist Irene Rodriguez.Guide a drone to grow a garden of abstractions by harmonizing with its surrounding environment.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 30,
+     "align": "center",
+     "lineHeight": 36,
+     "linkColor": "rgb(91, 182, 255)",
+     "x": 208,
+     "w": 507,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "01 gestacion jardin.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4104,
+     "frame": [
+      -239,
+      1906,
+      1021
+     ],
+     "gap": 20
+    },
+    {
+     "type": "image",
+     "src": "jardin oculto 03.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4118,
+     "frame": [
+      -239,
+      1911,
+      1020
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "jardinocultolevelsbosses03_1.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 0.7575,
+     "frame": [
+      -238,
+      1901,
+      1901
+     ],
+     "gap": 0,
+     "overlap": 489
+    },
+    {
+     "type": "image",
+     "src": "jardin oculto 04.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.2162,
+     "frame": [
+      -239,
+      1901,
+      1184
+     ],
+     "gap": 0,
+     "overlap": 178
+    },
+    {
+     "type": "text",
+     "html": "<p>Guide a drone to grow a garden of abstractions by harmonizing with its surrounding environment.</p>\n<p class=\"sp\"></p>\n<p>Guía un dron para sembrar un jardín de abstracciones armonizando el ambiente que lo rodea.</p>\n<p class=\"sp\"></p>\n<p>Using sustainable resources feed sculptural seeds to grow liminal entities and their surrounding environment. Maintain a mutualistic balance between the external and internal growth, with water, light and nurturing so that the environment proliferates.</p>\n<p class=\"sp\"></p>\n<p>Usando recursos sostenibles alimenta semillas escultóricas para hacer crecer entes liminales y el entorno natural a su alrededor. Mantén el balance de los recursos para que el ambiente prolifere.</p>\n<p class=\"sp\"></p>\n<p>Inspired by the work of Alfonso Quijano, Maria Thereza Negreiros,  and Ever Astudillo.</p>\n<p class=\"sp\"></p>\n<p>Inspirado en la obra de Alfonso Quijano, Maria Thereza Negreiros, y Ever Astudillo.</p>\n<p class=\"sp\"></p>\n<p>Navigation/Navegación:</p>\n<p class=\"sp\"></p>\n<p>Horizontal Movement: W,A,S,D</p>\n<p class=\"sp\"></p>\n<p>Vertical Movement: Q, E</p>\n<p class=\"sp\"></p>\n<p>Contextual Abilities/ Habilidades Contextuales: Space Bar</p>\n<p class=\"sp\"></p>\n<p>Collect Sunlight, Water, Seeds and Platforms (recolecta sol, agua, semillas, y plataformas para plantar)</p>\n<p>Distribute resources to plants (distribuye recursos a las plantas)</p>\n<p class=\"sp\"></p>\n<p>Equipo/Team:</p>\n<p class=\"sp\"></p>\n<p>Leo Castañeda: Direccion artística</p>\n<p class=\"sp\"></p>\n<p>Victor Gamboa: Diseño sonoro</p>\n<p class=\"sp\"></p>\n<p>Irene Rodriguez: Voz</p>\n<p>Jaime Soto Kure: Programación</p>\n<p class=\"sp\"></p>\n<p>Inspirado en la obra de Alfonso Quijano (concepto y composicion espacial), Maria Thereza Negreiros (abstraccion y ambientacion), y Ever Astudillo (perspectiva). Tambien inspirado en dias dia de jardineadas y conversaciones con Lauren Monzon.</p>\n<p class=\"sp\"></p>\n<p>Made During/Hecho en: Museo La Tertulia Game Jam Lab</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "x": 171,
+     "w": 572,
+     "gap": 93
+    },
+    {
+     "type": "heading",
+     "x": 13,
+     "w": 614,
+     "gap": 0,
+     "text": "credits",
+     "minHeight": 104,
+     "size": 30,
+     "color": "#000000",
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "file": "wolfsonian.html",
+   "title": "Wolfsonian",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "leo castaneda wolfsonian 2019 11.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "scroll"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 109,
+     "w": 696,
+     "gap": 43,
+     "children": [
+      {
+       "type": "image",
+       "src": "u19065-4.png",
+       "alt": "Live inventory",
+       "link": "index.html",
+       "x": 164,
+       "w": 368,
+       "ratio": 10.2222,
+       "gap": 30
+      },
+      {
+       "type": "text",
+       "html": "<p>Video</p>\n<p>The Wolfsonian Museum - FIU</p>\n<p>Fall 2019 - Spring 2020</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">Live Inventory is a 3D animation by Leo Castañeda, an award-winning Miami-based artist. Combining game-engine techniques with 3D-scan models from The Wolfsonian's collection, Castañeda brings artworks to life, as machine-age items from the exhibition A Universe of Things: Micky Wolfson Collects mutate into surreal virtual entities bound within uncanny display cases. In his mind-bending video, Castañeda dissolves the frontiers between objects, characters, and space, probing the impact of digitization on the evolution of everyday designs and our preconceptions about the human experience.</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">Curated by Yucef Merhi</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 30,
+       "align": "center",
+       "lineHeight": 36,
+       "linkColor": "rgb(0, 0, 0)",
+       "x": 95,
+       "w": 507,
+       "gap": 0
+      }
+     ],
+     "padBottom": 154
+    },
+    {
+     "type": "image",
+     "src": "wolfsonian vid leo castaneda 03.jpg",
+     "alt": "",
+     "link": "wolfsonian.html",
+     "full": true,
+     "ratio": 1.3483,
+     "frame": [
+      -235,
+      1899,
+      1068
+     ],
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/bRH4OfLp9iI",
+     "full": true,
+     "ratio": 1.3309,
+     "gap": 0,
+     "cropTop": 102
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda wolfsonian on site 01.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.1383,
+     "frame": [
+      -237,
+      1898,
+      1265
+     ],
+     "gap": 0,
+     "overlap": 28
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda wolfsonian 2019 01.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3483,
+     "frame": [
+      -237,
+      1899,
+      1068
+     ],
+     "gap": 0,
+     "overlap": 115
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda wolfsonian 2019 03.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3483,
+     "frame": [
+      -237,
+      1899,
+      1068
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda wolfsonian 2019 09.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3483,
+     "frame": [
+      -237,
+      1899,
+      1068
+     ],
+     "gap": 3
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda wolfsonian 2019 05.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3408,
+     "frame": [
+      -237,
+      1909,
+      1074
+     ],
+     "gap": 1
+    }
+   ]
+  },
+  {
+   "file": "khoj.html",
+   "title": "Khoj",
+   "background": {
+    "color": "#000000"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -15,
+     "w": 948,
+     "gap": 8,
+     "children": [
+      {
+       "type": "heading",
+       "x": 189,
+       "w": 600,
+       "gap": 40,
+       "text": "portable other for Virtual Reality",
+       "minHeight": 72,
+       "size": 30,
+       "color": "#000000",
+       "align": "center"
+      },
+      {
+       "type": "text",
+       "html": "<p>Virtual Reality Installation</p>\n<p>Khoj Studios, New Delhi, India</p>\n<p>2015</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px;text-align:left\">At the “<a href=\"https://khojstudios.org/project/20238-2/\" target=\"_blank\" rel=\"noopener\">Of Games III” Residency at Khoj </a> I explored the dialogue of physical experience with a virtual reality simulation. Game mechanics were applied and distilled in the carrying and passing of a VR sculpture resembling a small creature that merges with the body of the viewers/participants. The interactive sculpture had virtual reality goggles attached to its top and when activated, the viewer creates a symbiotic relationship with the object, as if holding another body. This object was the controller of the embedded virtual “game” space, and in-game navigation happened through an array of touch sensors. In addition to the core object, another sculpture in the room provided feedback to the virtual reality unit but was manipulated by other participants, creating a dynamic of visual access and auditory feedback. A set of paintings were also installed to question the origin of the virtual images. The viewers were made to feel like part of the exhibition space, part of the VR object and part of the painting interchangeably. Finally, an extension of the VR work was accessible through an online exploration game where viewers gained additional insight regarding the mixed reality relationships in the exhibition.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 30,
+       "align": "center",
+       "lineHeight": 36,
+       "linkColor": "rgb(91, 182, 255)",
+       "x": 137,
+       "w": 685,
+       "gap": 0
+      }
+     ],
+     "padBottom": 0
+    },
+    {
+     "type": "image",
+     "src": "khoj of gaming leo castaneda 2015 03.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.133,
+     "frame": [
+      -246,
+      1906,
+      1271
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda portable item crop 02 khoj new delhi gaming.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.5174,
+     "frame": [
+      -246,
+      1906,
+      949
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda portable item khoj india vertical.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 0.6735,
+     "frame": [
+      -246,
+      1916,
+      2138
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda of games iii residency report4.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 0.8933,
+     "frame": [
+      84,
+      1245,
+      1612
+     ],
+     "gap": 0,
+     "overlap": 57
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda of games iii residency khoj vr plans.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.6457,
+     "frame": [
+      84,
+      1245,
+      875
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda item khoj vr 3d model.jpg",
+     "alt": "",
+     "x": 14,
+     "w": 889,
+     "ratio": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "file": "vrfurnitureandsculptures.html",
+   "title": "VRFurnitureAndSculptures",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 6,
+     "w": 674,
+     "gap": 63,
+     "text": "VR Furniture and Sculptures",
+     "minHeight": 108,
+     "size": 25,
+     "color": "#000000",
+     "align": "left"
+    },
+    {
+     "type": "text",
+     "html": "<p>2013 - Present</p>\n<p style=\"font-size:18px;line-height:22px\">Ongoing series exploring the way the body interacts with virtual reality and gaming machines within active viewership. Inspired by futuristic industrial design, pre-columbian sculpture, biology (especially microscopic, plant and ocean), arcades, and the mythology of the Levels &amp; Bosses game universe.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 24,
+     "align": "left",
+     "lineHeight": 29,
+     "x": 77,
+     "w": 603,
+     "gap": 7
+    },
+    {
+     "type": "image",
+     "src": "castaneda_image02.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3496,
+     "frame": [
+      -236,
+      1908,
+      1067
+     ],
+     "gap": 38,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Item 93201, 2014, VR Sculpture, Hunter College MFA Thesis</p>\n<p><a href=\"https://vimeo.com/118765017\" rel=\"noopener\" target=\"_blank\">Video Documentation</a></p>",
+       "color": "rgb(255, 255, 255)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "rgb(91, 182, 255)",
+       "left": 44.24,
+       "top": 74.13,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "highresscreenshot00034.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.6725,
+     "frame": [
+      -237,
+      1910,
+      1255
+     ],
+     "gap": 0,
+     "cropTop": 394
+    },
+    {
+     "type": "image",
+     "src": "castaneda_leo_02.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.6271,
+     "frame": [
+      -237,
+      1906,
+      1439
+     ],
+     "gap": 0,
+     "cropTop": 554,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Item 93201, 2014, VR Sculpture, Hunter College MFA Thesis</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "left": 49.51,
+       "top": 84.63,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2014 vr space horse hangar.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.4754,
+     "frame": [
+      -237,
+      1899,
+      1100
+     ],
+     "gap": 0,
+     "cropTop": 124,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Item 93201 Vritual mockups, 2014</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "left": 57.78,
+       "top": 83.3,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "vr hoodie in action irl miami leo castaneda.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 0.9006,
+     "frame": [
+      -237,
+      1899,
+      1899
+     ],
+     "gap": 0,
+     "cropTop": 300,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Item for OveR Head Reality, VR Wearable, 2016</p>\n<p>Exhibited at <a href=\"irl-instituremiami.html\"><span style=\"font-weight:700\">IRL Institute</span></a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "rgb(91, 182, 255)",
+       "left": 64.44,
+       "top": 77.05,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda portable item khoj india compilation.jpg",
+     "alt": "",
+     "link": "khoj.html",
+     "full": true,
+     "ratio": 1.2598,
+     "frame": [
+      -243,
+      1905,
+      1143
+     ],
+     "gap": 0,
+     "overlap": 152,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Portable Other, VR Wearable, 2015, <a href=\"khoj.html\">Exhibited at Khoj Studios, in New Delhi India.</a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "rgb(91, 182, 255)",
+       "left": 63.54,
+       "top": 54.24,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "02 2021 mud found.jpg",
+     "alt": "",
+     "link": "mud.html",
+     "full": true,
+     "ratio": 1.3433,
+     "frame": [
+      -243,
+      1905,
+      1072
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Intensity Testing, VR Gaming installation, 2021,</p>\n<p><a href=\"mud.html\">MUD Foundation.</a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "rgb(91, 182, 255)",
+       "left": 59.44,
+       "top": 3.45,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "highresscreenshot00386.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.5174,
+     "frame": [
+      -243,
+      1905,
+      949
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "06 level and bosses pause menu concept.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.9645,
+     "frame": [
+      -244,
+      1905,
+      733
+     ],
+     "gap": 0,
+     "overlays": [
+      {
+       "type": "text",
+       "html": "<p>Maloca Pause Menu VR,</p>\n<p>Locust Projects, 2022</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "left": 81.25,
+       "top": 79.4,
+       "width": 26.94
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda vr 02 poster.jpg",
+     "alt": "",
+     "x": 153,
+     "w": 599,
+     "ratio": 0.6941,
+     "gap": 26
+    },
+    {
+     "type": "text",
+     "html": "<p>Boss Extension, 2013, VR Sculpture, Hunter College MFA program.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 763,
+     "w": 440,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda vr 01 sculpture.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.5686,
+     "frame": [
+      -236,
+      1897,
+      918
+     ],
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "file": "video-games.html",
+   "title": "Video Games",
+   "background": {
+    "color": "#000000"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 13,
+     "w": 669,
+     "gap": 115,
+     "text": "VIDEO GAMES",
+     "minHeight": 58,
+     "size": 49,
+     "color": "#ffffff",
+     "align": "left"
+    },
+    {
+     "type": "image",
+     "src": "edny alien font capsule 01 5pt stroke-01-crop-u174479.png",
+     "alt": "",
+     "link": "https://store.steampowered.com/app/897980/Levels__Bosses/?beta=0",
+     "x": 20,
+     "w": 347,
+     "ratio": 2.5515,
+     "gap": 44
+    },
+    {
+     "type": "text",
+     "html": "<p>You, The Other, adapt to a cataclysmic explosion using vibrational touch terraforming, camouflage, &amp; electromagnetic sensors. Explore neo-primordial sci-fi worlds, solve environmental puzzles, &amp; alter relationships with bosses in this singleplayer philosophical adventure game.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://store.steampowered.com/app/897980/Levels__Bosses/\" target=\"_blank\" rel=\"noopener\">Link to Levels &amp; Bosses Steam Page</a></p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "linkColor": "rgb(84, 255, 91)",
+     "x": 13,
+     "w": 998,
+     "gap": 44
+    },
+    {
+     "type": "image",
+     "src": "touch terraforming.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3408,
+     "frame": [
+      -247,
+      1909,
+      1074
+     ],
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "otroinventariolevelsandbosses2021800p.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3358,
+     "frame": [
+      -243,
+      1916,
+      1078
+     ],
+     "gap": 0,
+     "overlap": 94
+    },
+    {
+     "type": "image",
+     "src": "screenshot01538 amazon future biome.png",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3408,
+     "frame": [
+      -247,
+      1909,
+      1074
+     ],
+     "gap": 0,
+     "overlap": 137
+    },
+    {
+     "type": "image",
+     "src": "07 levelsbosses pause menu(1).jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 2.127,
+     "frame": [
+      -247,
+      1914,
+      736
+     ],
+     "gap": 0,
+     "cropTop": 59
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/DU6TYUhoqRE",
+     "full": true,
+     "ratio": 2.9032,
+     "gap": 0
+    },
+    {
+     "type": "heading",
+     "x": 13,
+     "w": 614,
+     "gap": 129,
+     "text": "gestacion: Jardin oculto",
+     "minHeight": 104,
+     "size": 30,
+     "color": "#fefefe",
+     "align": "left"
+    },
+    {
+     "type": "text",
+     "html": "<p>Experimental video game</p>\n<p><a href=\"https://levelsandbosses.itch.io/jardin-oculto\" target=\"_blank\" rel=\"noopener\">itch.io</a></p>\n<p>Museo La Tertulia, Cali, Colombia</p>\n<p>2020</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Premio en arte, Museo La Tertulia Game Jam Lab, Cali, Colombia. A game that will re-integrate into Levels-&amp;-Bosses where players use sustainable resources to feed sculptural seeds and grow liminal entities plus their surrounding environment. As a drone, maintain a mutualistic balance between the external and internal growth, with water, light and nurturing so that the environment flourishes. Made through the Museo La Tertulia (Cali, Colombia) in collaboration with programmer Jaime Soto Kure, musician/artist Victor Gamboa, and vocalist Irene Rodriguez.Guide a drone to grow a garden of abstractions by harmonizing with its surrounding environment.</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 30,
+     "align": "left",
+     "lineHeight": 36,
+     "linkColor": "rgb(91, 182, 255)",
+     "x": 21,
+     "w": 507,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "01 gestacion jardin.jpg",
+     "alt": "",
+     "link": "museo-la-tertulia.html",
+     "full": true,
+     "ratio": 1.4062,
+     "frame": [
+      -247,
+      1911,
+      1024
+     ],
+     "gap": 94
+    },
+    {
+     "type": "image",
+     "src": "jardinocultolevelsbosses03_1.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.0534,
+     "frame": [
+      -247,
+      1901,
+      1901
+     ],
+     "gap": 0,
+     "cropTop": 534
+    },
+    {
+     "type": "image",
+     "src": "jardin oculto 04.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.2162,
+     "frame": [
+      -247,
+      1901,
+      1184
+     ],
+     "gap": 0,
+     "overlap": 179
+    }
+   ]
+  },
+  {
+   "file": "irl-instituremiami.html",
+   "title": "IRL InstitureMiami",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 214,
+     "w": 507,
+     "gap": 34,
+     "text": "items in varied renders",
+     "sub": "Multimedia solo exhibition<br>IRL Institute, Miami, FL<br>2016",
+     "minHeight": 274,
+     "size": 30,
+     "color": "#000000",
+     "align": "center"
+    },
+    {
+     "type": "text",
+     "html": "<p>\"Items in Varied Renders\" at IRL Institute in Miami is an exploration of a space where mythological worlds from my video game, Levels &amp; Bosses, transform into textures and forms of a future domestic existence.  In the virtual space, figures merge into machines, furniture, and body extensions in order to enter their own virtual spaces. The distinction between human and object is blurred by both the figures' lack of interaction with their external environment, as well as the ubiquitous unifying monochromatic textures pulled from my paintings, photos and drawings, creating a space that oscillates between charge of history and meaning, and erosion of histories.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "x": 214,
+     "w": 507,
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://www.youtube.com/embed/nW9LQ2h9sec",
+     "full": true,
+     "ratio": 1.5551,
+     "gap": 46
+    },
+    {
+     "type": "text",
+     "html": "<p>Prototyping virtual interactions, here the person with the VR Wearable sees a maquette of the scene that originated the painting as if viewing a small architectural model. The head as camera swoops over vast distances to observe a showroom of sentient sculptural machines for viewing virtual reality interacting with post-human beings.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 51,
+     "w": 800,
+     "gap": 28
+    },
+    {
+     "type": "image",
+     "src": "vr hoodie in action irl miami leo castaneda.jpg",
+     "alt": "",
+     "link": "irl-instituremiami.html",
+     "full": true,
+     "ratio": 0.6796,
+     "frame": [
+      -244,
+      1936,
+      2119
+     ],
+     "gap": 101
+    },
+    {
+     "type": "image",
+     "src": "02 overhead vr sculpture 5.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3383,
+     "frame": [
+      -244,
+      1899,
+      1241
+     ],
+     "gap": 0,
+     "cropTop": 165
+    },
+    {
+     "type": "image",
+     "src": "high resolution screenshot number 167 ac.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.0612,
+     "frame": [
+      -244,
+      1899,
+      1357
+     ],
+     "gap": 0,
+     "overlap": 16
+    },
+    {
+     "type": "image",
+     "src": "10 castaneda_leo2.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.1198,
+     "frame": [
+      -244,
+      1906,
+      1295
+     ],
+     "gap": 0,
+     "cropTop": 9
+    },
+    {
+     "type": "image",
+     "src": "text-ure on uv map m.jpg",
+     "alt": "",
+     "x": -15,
+     "w": 961,
+     "ratio": 0.9948,
+     "gap": 82
+    },
+    {
+     "type": "image",
+     "src": "irl closing collage room with people.jpg",
+     "alt": "",
+     "x": 71,
+     "w": 759,
+     "ratio": 1.5,
+     "gap": 83
+    },
+    {
+     "type": "heading",
+     "x": 154,
+     "w": 252,
+     "gap": 49,
+     "text": "Press release",
+     "minHeight": 44,
+     "size": 18,
+     "color": "#000000",
+     "align": "left"
+    },
+    {
+     "type": "text",
+     "html": "<p>IRL is pleased to present Items in Varied Renders, an exhibition of paintings, drawings, video, interactive sculpture and virtual reality by Leo Castaneda. The exhibition plays with ideas of mixed reality- the merging of real and virtual worlds. Forms entering and exiting various mediums create a constant feedback loop; images and textures seen in virtual simulations may originate from physical pieces, and vice versa.</p>\n<p class=\"sp\"></p>\n<p>The show’s name borrows from the vocabulary of video games, where the word 'item' describes objects of value, tools or even characters with artificial intelligence. In video games, collections of items are assembled in various manners: from menus to showrooms reminiscent of furniture stores. Items in Varied Renders functions as a physical showroom in and of itself, while the virtual environment also functions in part as a showroom of more semi-functional sculptures used for viewing virtual reality environments.</p>\n<p>In the virtual space, figures merge into machines, furniture, and body extensions in order to enter their own virtual spaces. The distinction between human and object is blurred by both the figures' lack of interaction with their external environment, as well as the ubiquitous unifying monochromatic textures pulled from Castaneda's paintings, photos and drawings. Personal photos from visiting family in the Amazon region sit next to appropriated images from diverse sources on the internet and screengrabs of instances in the creation of artworks, various origins and histories blend together as they become abstract textures and patterns. The resulting aesthetic reads modernist alien sci-fi mixed with a gray-scale psychedelia. It is a space somewhere between the past, present and speculative future that merges interior design with videogame arcades, while also inevitably highlighting the design of the exhibition itself.</p>\n<p class=\"sp\"></p>\n<p>IRL is an artist run gallery founded by Eddie Negron and Marla Rosen</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 165,
+     "w": 572,
+     "gap": 23
+    }
+   ]
+  },
+  {
+   "file": "paintings.html",
+   "title": "Paintings",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 20,
+     "w": 914,
+     "gap": 55,
+     "text": "select paintings",
+     "minHeight": 58,
+     "size": 24,
+     "color": "#000000",
+     "align": "left"
+    },
+    {
+     "type": "text",
+     "html": "<p>Non-linear arrangement 2009-present</p>\n<p>All in the levels and bosses series.</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 18,
+     "align": "left",
+     "lineHeight": 22,
+     "x": 122,
+     "w": 728,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "traveller palm other leo castaneda.jpg",
+     "alt": "Traveller Palm Other, painting by Leo Castañeda",
+     "x": 122,
+     "w": 560,
+     "ratio": 0.5627,
+     "gap": 110,
+     "dec17": true
+    },
+    {
+     "type": "text",
+     "html": "<p>Traveller Palm Other</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 128,
+     "w": 648,
+     "gap": 5,
+     "dec17": true
+    },
+    {
+     "type": "image",
+     "src": "level one2.jpg",
+     "alt": "",
+     "x": 122,
+     "w": 652,
+     "ratio": 0.9985,
+     "gap": 110
+    },
+    {
+     "type": "text",
+     "html": "<p>Level One, 2009, Oil and ink on canvas, 24x24 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 128,
+     "w": 648,
+     "gap": 5
+    },
+    {
+     "type": "image",
+     "src": "04 l1withbwoverlayvisor painting leo castaneda945x563.jpg",
+     "alt": "",
+     "x": -25,
+     "w": 945,
+     "ratio": 1.6815,
+     "gap": 61
+    },
+    {
+     "type": "text",
+     "html": "<p>L1 with BW Visor, 2021, Oil and acrylic on canvas, 84x50 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 164,
+     "w": 648,
+     "gap": 4
+    },
+    {
+     "type": "image",
+     "src": "item showroom highresolution screenshot -137 hd.jpg",
+     "alt": "",
+     "x": -35,
+     "w": 965,
+     "ratio": 1.4006,
+     "gap": 63
+    },
+    {
+     "type": "text",
+     "html": "<p>Item Showroom High Resolution Screenshot #137, 2015, Oil and acrylic on canvas, 84x60 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 134,
+     "w": 648,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "text-ure on uv map m.jpg",
+     "alt": "",
+     "x": -33,
+     "w": 961,
+     "ratio": 0.9948,
+     "gap": 67
+    },
+    {
+     "type": "text",
+     "html": "<p>Text-Ur-UVMap, 2016, Oil and acrylic on canvas, 84x60 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 164,
+     "w": 648,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "item showroom highresolution screenshot -175.jpg",
+     "alt": "",
+     "x": -32,
+     "w": 960,
+     "ratio": 1.4307,
+     "gap": 67
+    },
+    {
+     "type": "text",
+     "html": "<p>Item Showroom High Resolution Screenshot #175, 2015, Oil and acrylic on canvas, 84x60 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 124,
+     "w": 648,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "unreal -engine - painting leo castaneda.jpg",
+     "alt": "",
+     "x": -12,
+     "w": 920,
+     "ratio": 1.0,
+     "gap": 57
+    },
+    {
+     "type": "text",
+     "html": "<p>Unreal Painting, 2016, Acrylic on canvas, 72x72 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 134,
+     "w": 648,
+     "gap": 9
+    },
+    {
+     "type": "image",
+     "src": "purple 11x14 small painting.jpg",
+     "alt": "",
+     "x": 28,
+     "w": 839,
+     "ratio": 0.7856,
+     "gap": 58
+    },
+    {
+     "type": "text",
+     "html": "<p>Other in Training Rooms, 2021, Oil on canvas, 11x14 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 141,
+     "w": 648,
+     "gap": 2
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda level one-four.jpg",
+     "alt": "",
+     "x": -20,
+     "w": 936,
+     "ratio": 1.4118,
+     "gap": 64
+    },
+    {
+     "type": "text",
+     "html": "<p>Level One-Eight, 2010, Oil and acrylic on canvas, 72x60 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 163,
+     "w": 648,
+     "gap": 16
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda level one-six.jpg",
+     "alt": "",
+     "x": -11,
+     "w": 916,
+     "ratio": 1.1974,
+     "gap": 51
+    },
+    {
+     "type": "text",
+     "html": "<p>Level One-Six, 2010, Oil and ink on canvas, 72x60 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 163,
+     "w": 648,
+     "gap": 11
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda ultra hd inv boss.jpg",
+     "alt": "",
+     "x": 10,
+     "w": 875,
+     "ratio": 1.8305,
+     "gap": 56
+    },
+    {
+     "type": "text",
+     "html": "<p>First Boss Inverted and expanded view, 2015, Oil and acrylic on canvas, 14x7 feet</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 163,
+     "w": 648,
+     "gap": 15
+    },
+    {
+     "type": "image",
+     "src": "l1 flyover.jpg",
+     "alt": "",
+     "x": 6,
+     "w": 884,
+     "ratio": 1.3333,
+     "gap": 52
+    },
+    {
+     "type": "text",
+     "html": "<p>L1 Flythrough, 2021, Oil on canvas, 48x36 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 163,
+     "w": 648,
+     "gap": 6
+    },
+    {
+     "type": "image",
+     "src": "interior 30x24 painting s l.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.629,
+     "frame": [
+      150,
+      1105,
+      884
+     ],
+     "gap": 60
+    },
+    {
+     "type": "text",
+     "html": "<p>Living Interior, 2021, Oil on canvas, 30x24 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 203,
+     "w": 648,
+     "gap": 11
+    },
+    {
+     "type": "image",
+     "src": "castaneda_image19.jpg",
+     "alt": "",
+     "x": 203,
+     "w": 490,
+     "ratio": 0.6542,
+     "gap": 56
+    },
+    {
+     "type": "text",
+     "html": "<p>Other World Texture, 2012, Oil on canvas, 48x72 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 211,
+     "w": 648,
+     "gap": 8
+    },
+    {
+     "type": "image",
+     "src": "other embodiment_ornamented drone lander hd.jpg",
+     "alt": "",
+     "x": 240,
+     "w": 416,
+     "ratio": 0.5149,
+     "gap": 59
+    },
+    {
+     "type": "text",
+     "html": "<p>Embodiment Drone Lander, 2023, Oil on canvas, 16x30inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 240,
+     "w": 648,
+     "gap": 14
+    },
+    {
+     "type": "image",
+     "src": "other embodiment_pause menu instrument(1).jpg",
+     "alt": "",
+     "x": 214,
+     "w": 468,
+     "ratio": 0.7946,
+     "gap": 52
+    },
+    {
+     "type": "text",
+     "html": "<p>Embodiment  BW Instrument 01 2023, Oil on canvas, 8x10 inches</p>",
+     "color": "rgb(127, 127, 127)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 163,
+     "w": 648,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "file": "bronxmuseum.html",
+   "title": "BronxMuseum",
+   "background": {
+    "color": "#FFFFFF",
+    "image": "blurdrawland.jpg",
+    "repeat": "repeat",
+    "position": "left top",
+    "attachment": "scroll"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": -15,
+     "w": 946,
+     "gap": 109,
+     "text": "First boss Encounter 001",
+     "minHeight": 167,
+     "size": 30,
+     "color": "#ffffff",
+     "align": "center"
+    },
+    {
+     "type": "text",
+     "html": "<p>Bronx Museum AIM Biennial</p>\n<p>CGI Film (2017)</p>\n<p>3 mins</p>",
+     "color": "rgb(255, 255, 255)",
+     "size": 30,
+     "align": "center",
+     "lineHeight": 36,
+     "x": 110,
+     "w": 655,
+     "gap": 0
+    },
+    {
+     "type": "video",
+     "src": "https://player.vimeo.com/video/224776835",
+     "full": true,
+     "ratio": 1.4076,
+     "gap": 0
+    },
+    {
+     "type": "image",
+     "src": "leo castaneda level one-preview 05.jpg",
+     "alt": "",
+     "full": true,
+     "ratio": 1.3483,
+     "frame": [
+      -236,
+      1899,
+      1068
+     ],
+     "gap": 0
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -5,
+     "w": 926,
+     "gap": 0,
+     "children": [
+      {
+       "type": "heading",
+       "x": 70,
+       "w": 565,
+       "gap": 62,
+       "text": "exhibition info",
+       "minHeight": 85,
+       "size": 30,
+       "color": "#000000",
+       "align": "left"
+      },
+      {
+       "type": "text",
+       "html": "<p>The Fourth AIM Biennial features the work of seventy-two emerging artists from the 2016 and 2017 classes of the Bronx Museum’s Artist in the Marketplace (AIM) program. AIM provides professional development resources to emerging artists living and working in the New York metropolitan area. The exhibition is organized by Aylet Ojeda Jequin, Associate Curator of Contemporary Art, National Museum of Fine Arts, Havana; and the Bronx Museum’s Christine Licata, Director of Community and Public Programs; and, Heather Reyes, Exhibitions and Collections Manager.\"</p>\n<p class=\"sp\"></p>\n<p>Participating Artists:</p>\n<p>Seyi Adebanjo, Constanza Alarcon-Tennen, Francheska Alcantara, Amanda Alfieri, Setare Arashloo, Sabrina Barrios, Milcah Bassel, Laura Bernstein, Leo Castaneda, Kiran Chandra, Jesse Chun, Clare Churchouse, Maya Ciarrocchi, Lionel Cruet, Craig Damrauer, Sophia Dawson, Rose DeSiano, Luba Drozd, Carrie Elston Tunick, Dolores Furtado, Dhanashree Gadiyar, Ivan Gaete, Ana Garces Kiley, Pablo Garcia, Dakota Gearhart, Michelle Gevint, Naima Green, Uraline Septembre Hager, Kathie Halfin, Bang Geul Han, Amber Heaton, Robert Hernandez, Chika, Sara Jimenez, Merritt Johnson, Dominika Ksel, Stephanie Lindquist, Tammy Kiku Logan, Lulu Meng, Estefani Mercedes, Coralina Meyer, Kyle Meyer, Joiri Minaya, Pablo Montealegre, Shayok Mukhopadhyay, Jasmine Murrell, Zahra Nazari, Christie Neptune, Brandon Neubauer, Ana Penalba, Nestor Perez-Moliere, Anna Pinkas, Gustavo Prado, Elise Rasmussen, David Rios-Ferreira, Sarah Sagarin, Annesofie Sandal, Giovana Schluter, Kristine Servia, Dustina Sherbine, David Shrobe, Tiffany Smith, Vered Snear, Rachel Sydlowski, Mikolaj Szoska, Adrienne Tarver, Rosemary Taylor, Heryk Tomassini, Ekaterina Vanovskaya, Alisha Wessler, Doohyun Yoon, Jayoung Yoon</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "x": 71,
+       "w": 761,
+       "gap": 0
+      }
+     ],
+     "padBottom": 68
+    }
+   ]
+  },
+  {
+   "file": "oolite-arts.html",
+   "title": "Oolite Arts",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Between a view and a milestone</p>\n<p>+</p>\n<p>Altered States of Conciousness</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:24px;line-height:29px\">Game installation and wallpaper</p>\n<p style=\"font-size:24px;line-height:29px\">Oolite Arts, Miami, FL</p>\n<p style=\"font-size:24px;line-height:29px\">2018/2019</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Installations while in residency at Oolite Arts in Miami. Curated by Claire Breukel and Angelica Arbelaez.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 30,
+     "align": "center",
+     "lineHeight": 36,
+     "x": 208,
+     "w": 507,
+     "gap": 60
+    },
+    {
+     "type": "image",
+     "src": "acsf vitrine 2019 leo castaneda oolite.jpg",
+     "alt": "",
+     "link": "oolite-arts.html",
+     "full": true,
+     "ratio": 1.7143,
+     "frame": [
+      -236,
+      1899,
+      840
+     ],
+     "gap": 35
+    },
+    {
+     "type": "image",
+     "src": "art center vitrine oolite s leo castaneda.jpg",
+     "alt": "",
+     "link": "oolite-arts.html",
+     "full": true,
+     "ratio": 1.0698,
+     "frame": [
+      -237,
+      1904,
+      1346
+     ],
+     "gap": 0
+    },
+    {
+     "type": "text",
+     "html": "<p>Inventory</p>\n<p>Wallpaper, drawing, painting, 3d printing, fabric</p>\n<p>8x20 feet</p>\n<p class=\"sp\"></p>\n<p>In video games an inventory describes a menu or area where collections of items are held. It is the storage of objects, costumes, attributes, images, and maps of the world the player/viewer/character(s) inhabits. For this exhibition I assembled a collection of digital and handmade images from my video game Levels and Bosses into a non-linear exploration of meaning making. The game takes into account the progression structures found in many videogames where one enters an area known as a \"Level\" and at the end of each \"Level\" one reaches an antagonist and/or gatekeeper known as a Boss that must be defeated in order to progress to the next environment. It is a structure that binds mythologies, corporations and other conglomerates of power, but it is also a structure that through my work I analyze and subvert. Also explored are \"Items\" in a game, which are the trophies, remnants, weapons and tools found its levels and bosses, and whose designs directly reflect their environment and constituents. The inventory is the accumulation of material, the interface to that place where ownership of information and power is assembles. This piece acts as a database of nodes of characters, attributes, objects and environments, anticipating a narrative, relationship or conspiracy, while providing tension that it may not add up to anything in the end.</p>",
+     "color": "rgb(0, 0, 0)",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 101,
+     "w": 920,
+     "gap": 92
+    },
+    {
+     "type": "image",
+     "src": "art center exhibition 02.jpg",
+     "alt": "",
+     "x": 554,
+     "w": 724,
+     "ratio": 1.0,
+     "gap": 93
+    },
+    {
+     "type": "image",
+     "src": "art center exhibition.jpg",
+     "alt": "",
+     "x": -362,
+     "w": 736,
+     "ratio": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "file": "whitney-biennial.html",
+   "title": "Whitney Biennial 2026",
+   "background": {
+    "color": "#0b2418",
+    "image": "2026 camoflux incendio igapo 360 vertical.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "Camoflux: Levels + Bosses",
+       "sub": "Video game installation: Incendio Igapó<br>Whitney Biennial 2026<br>Whitney Museum of American Art, New York<br>March 8 - August 23, 2026",
+       "size": 30,
+       "color": "#000000",
+       "align": "center",
+       "x": 173,
+       "w": 507,
+       "gap": 54
+      },
+      {
+       "type": "text",
+       "html": "<p>Camoflux: Levels &amp; Bosses Video Game Installation Incendio Igapó (2023-26) is an ultra-high-definition video game presented with sculptural fiberglass furniture and vinyl wallpaper. Alongside it, Camoflux Incendio Igapó 360 (2026) is a 360-degree flythrough of the game world, captured in the engine at 8K with custom software (8:10).</p>\n<p class=\"sp\"></p>\n<p>The game grows out of María Thereza Negreiros's Amazonian painting series (Igapós, Selvas, Incendios). Her scanned paintings live inside the game as textures, next to patterned drawings made after a trip to the Amazon in 2012. The level follows a water arc that connects three biomes: páramo, igapó, and mangrove.</p>\n<p class=\"sp\"></p>\n<p>A preview of the game is available on <a href=\"https://store.steampowered.com/app/897980/Levels__Bosses/\" target=\"_blank\" rel=\"noopener\">Steam</a>. The installation is in the collection of the Whitney Museum of American Art; Camoflux Incendio Igapó 360 is in the collection of the Thoma Foundation.</p>\n<p class=\"sp\"></p>\n<p>Whitney Biennial 2026 was organized by Marcela Guerrero and Drew Sawyer, with Beatriz Cifuentes and Carina Martinez. <a href=\"https://whitney.org/exhibitions/2026-biennial\" target=\"_blank\" rel=\"noopener\">Exhibition page</a>.</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "linkColor": "#5BB6FF",
+       "x": 173,
+       "w": 507,
+       "gap": 44
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2026 whitney biennial incendio igapo installation films about artists.jpg",
+     "alt": "Camoflux video game installation at the Whitney Biennial 2026",
+     "full": true,
+     "ratio": 1.7123,
+     "gap": 110
+    },
+    {
+     "type": "text",
+     "html": "<p>Installation view, Whitney Biennial 2026. Photo: Films About Artists.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux incendio igapo 360 red plus green.jpg",
+     "alt": "Still from Camoflux Incendio Igapó 360",
+     "full": true,
+     "ratio": 1.7778,
+     "gap": 60
+    },
+    {
+     "type": "text",
+     "html": "<p>Camoflux Incendio Igapó 360, 2026. 8K in-game capture.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 whitney biennial two views films about artists.jpg",
+     "alt": "Visitors playing Camoflux at the Whitney Biennial 2026",
+     "full": true,
+     "ratio": 2.2901,
+     "gap": 60
+    },
+    {
+     "type": "text",
+     "html": "<p>Visitors at the installation. Photos: Films About Artists.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux incendio igapo 360 vertical.jpg",
+     "alt": "Vertical still from Camoflux Incendio Igapó 360",
+     "x": 185,
+     "w": 560,
+     "ratio": 0.5625,
+     "gap": 90
+    },
+    {
+     "type": "text",
+     "html": "<p>Camoflux Incendio Igapó 360, vertical view.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 185,
+     "w": 560,
+     "gap": 10
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -72,
+     "w": 920,
+     "gap": 110,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "credits",
+       "size": 30,
+       "color": "#000000",
+       "align": "left",
+       "x": 85,
+       "w": 466,
+       "gap": 60
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda | Artist, game director</p>\n<p>In collaboration with María Thereza Negreiros | Paintings</p>\n<p>Jaime Soto Kure | Programmer</p>\n<p>Victor Gamboa | Sound</p>\n<p>Eric Cloutier | Furniture fabrication</p>\n<p class=\"sp\"></p>\n<p>Photos by Films About Artists</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "#5BB6FF",
+       "x": 158,
+       "w": 572,
+       "gap": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "whitney-artport.html",
+   "title": "Camoflux Recall Grotto",
+   "background": {
+    "color": "#1d7c62",
+    "image": "2026 camoflux recall grotto hd screenshot.jpg",
+    "repeat": "repeat",
+    "position": "center top",
+    "attachment": "fixed"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "Camoflux Recall Grotto",
+       "sub": "Web-based game<br>Commissioned for the Whitney Biennial 2026<br>artport, Whitney Museum of American Art",
+       "size": 30,
+       "color": "#000000",
+       "align": "center",
+       "x": 173,
+       "w": 507,
+       "gap": 54
+      },
+      {
+       "type": "text",
+       "html": "<p>Camoflux Recall Grotto is a browser game about cultivating a garden in a primordial grotto. You play as an organic drone hovering above the water, gathering water and sunlight to feed cyberflora. The plants grow slowly and, as they sprout, reveal holographic memories from past and future worlds.</p>\n<p class=\"sp\"></p>\n<p>Instead of rapid, continual progression, the game asks for patience and care. It draws on the Brazilian Amazon and the South Florida Everglades, and on the work of Colombian artists María Thereza Negreiros, Ever Astudillo, and Alfonso Quijano.</p>\n<p class=\"sp\"></p>\n<p>Commissioned by the Whitney Museum of American Art for artport, its online gallery for internet art, and acquired into the collection.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://whitney.org/exhibitions/camoflux-recall-grotto\" target=\"_blank\" rel=\"noopener\">Play Camoflux Recall Grotto on artport</a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "linkColor": "#5BB6FF",
+       "x": 173,
+       "w": 507,
+       "gap": 44
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux recall grotto artport screenshot.jpg",
+     "alt": "Still from Camoflux Recall Grotto",
+     "full": true,
+     "ratio": 1.3333,
+     "gap": 110,
+     "link": "https://whitney.org/exhibitions/camoflux-recall-grotto"
+    },
+    {
+     "type": "text",
+     "html": "<p>Camoflux Recall Grotto, 2026. Web-based game.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux recall grotto hd screenshot.jpg",
+     "alt": "Planting a recall seed in Camoflux Recall Grotto",
+     "full": true,
+     "ratio": 1.83,
+     "gap": 60,
+     "link": "https://whitney.org/exhibitions/camoflux-recall-grotto"
+    },
+    {
+     "type": "text",
+     "html": "<p>Planting a recall seed.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -72,
+     "w": 920,
+     "gap": 110,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "credits",
+       "size": 30,
+       "color": "#000000",
+       "align": "left",
+       "x": 85,
+       "w": 466,
+       "gap": 60
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda | Game design and direction</p>\n<p>Jaime Soto Kure | Programming</p>\n<p>Victor Gamboa | Sound design</p>\n<p>Irene Rodríguez | Voice</p>\n<p>Edny Jean Joseph | Graphic design support</p>\n<p class=\"sp\"></p>\n<p>First prototyped during the Game Jam Lab of Museo La Tertulia, Cali</p>\n<p>Commissioned by the Whitney Museum of American Art for its artport website</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "#5BB6FF",
+       "x": 158,
+       "w": 572,
+       "gap": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "elektra-biennial.html",
+   "title": "ELEKTRA Biennial 2026",
+   "background": {
+    "color": "#000000"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "Camoflux: Machine Mangrove",
+       "sub": "Video game installation<br>F(R)ICTION: Art and Games, 8th ELEKTRA Biennial<br>Arsenal Contemporary Art Montréal, October 15 - November 15, 2026",
+       "size": 30,
+       "color": "#000000",
+       "align": "center",
+       "x": 173,
+       "w": 507,
+       "gap": 54
+      },
+      {
+       "type": "text",
+       "html": "<p>Camoflux: Levels &amp; Bosses: Machine Mangrove brings the game into a playable room: the game on screen, a large printed mural of the mangrove biome, and sculptural seating for players.</p>\n<p class=\"sp\"></p>\n<p>F(R)ICTION, the 8th edition of the ELEKTRA Biennial, looks at games as a form of contemporary art. Curated by Lynn Hughes and Ida Toft, it brings together artists coming from art schools and designers from the game community, to show how both have expanded what a game can be.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://www.elektramontreal.ca/en/evenement/biennale-2026\" target=\"_blank\" rel=\"noopener\">ELEKTRA Biennial 2026</a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "linkColor": "#5BB6FF",
+       "x": 173,
+       "w": 507,
+       "gap": 44
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2026 elektra machine mangrove nina gibelin souchon 09064.jpg",
+     "alt": "Camoflux: Machine Mangrove installation at the ELEKTRA Biennial",
+     "full": true,
+     "ratio": 1.4002,
+     "gap": 110
+    },
+    {
+     "type": "text",
+     "html": "<p>Installation view, F(R)ICTION: Art and Games, Arsenal Contemporary Art Montréal. Photo: Nina Gibelin Souchon.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 elektra machine mangrove nina gibelin souchon 08114.jpg",
+     "alt": "A player at Camoflux: Machine Mangrove",
+     "full": true,
+     "ratio": 1.4004,
+     "gap": 60
+    },
+    {
+     "type": "text",
+     "html": "<p>Photo: Nina Gibelin Souchon.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -72,
+     "w": 920,
+     "gap": 110,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "credits",
+       "size": 30,
+       "color": "#000000",
+       "align": "left",
+       "x": 85,
+       "w": 466,
+       "gap": 60
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda | Artist, game director</p>\n<p class=\"sp\"></p>\n<p>Photos by Nina Gibelin Souchon</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "#5BB6FF",
+       "x": 158,
+       "w": 572,
+       "gap": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "art-of-the-game.html",
+   "title": "The Art of the Game",
+   "background": {
+    "color": "#ffffff",
+    "image": "beanbagdesign02 bottom 1980 leo castaneda texture.jpg",
+    "repeat": "repeat-y",
+    "position": "center top",
+    "attachment": "scroll"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 0,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "Camoflux World Inventory",
+       "sub": "Public sculpture<br>The Art of the Game, ARTS 14C<br>Gansevoort Peninsula, New York, summer 2026",
+       "size": 30,
+       "color": "#000000",
+       "align": "center",
+       "x": 173,
+       "w": 507,
+       "gap": 54
+      },
+      {
+       "type": "text",
+       "html": "<p>For the FIFA World Cup 2026, ARTS 14C and the New York New Jersey Host Committee invited twenty-three artists, one for each World Cup, to reimagine the soccer ball as public sculpture. The six-foot balls were installed across New York City and New Jersey for the summer.</p>\n<p class=\"sp\"></p>\n<p>Camoflux World Inventory stood at Gansevoort Peninsula, across from the Whitney Museum of American Art, during the Whitney Biennial.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://arts14c.org/the-art-of-the-game-castaneda/\" target=\"_blank\" rel=\"noopener\">The Art of the Game on ARTS 14C</a></p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 18,
+       "align": "left",
+       "lineHeight": 22,
+       "linkColor": "#5BB6FF",
+       "x": 173,
+       "w": 507,
+       "gap": 44
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux world inventory gansevoort tim kovolinko.jpg",
+     "alt": "Camoflux World Inventory at Gansevoort Peninsula, across from the Whitney Museum",
+     "full": true,
+     "ratio": 1.4993,
+     "gap": 110
+    },
+    {
+     "type": "text",
+     "html": "<p>Camoflux World Inventory, 2026, at Gansevoort Peninsula across from the Whitney Museum. Photo courtesy of Tim Kovolinko.</p>",
+     "color": "#000000",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux world inventory art of the game.jpg",
+     "alt": "Camoflux World Inventory, six-foot soccer ball sculpture",
+     "x": 126,
+     "w": 678,
+     "ratio": 1.5,
+     "gap": 90
+    },
+    {
+     "type": "text",
+     "html": "<p>Camoflux World Inventory, 2026.</p>",
+     "color": "#000000",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 126,
+     "w": 678,
+     "gap": 10
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": -72,
+     "w": 920,
+     "gap": 110,
+     "padBottom": 70,
+     "children": [
+      {
+       "type": "heading",
+       "text": "credits",
+       "size": 30,
+       "color": "#000000",
+       "align": "left",
+       "x": 85,
+       "w": 466,
+       "gap": 60
+      },
+      {
+       "type": "text",
+       "html": "<p>Leo Castañeda | Artist</p>\n<p class=\"sp\"></p>\n<p>Presented by ARTS 14C in partnership with the New York New Jersey 2026 World Cup Host Committee</p>\n<p class=\"sp\"></p>\n<p>Photo courtesy of Tim Kovolinko</p>",
+       "color": "rgb(0, 0, 0)",
+       "size": 14,
+       "align": "left",
+       "lineHeight": 17,
+       "linkColor": "#5BB6FF",
+       "x": 158,
+       "w": 572,
+       "gap": 30
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
