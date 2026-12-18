@@ -81,8 +81,8 @@ def render(b, parent_w):
         return f'<div class="{" ".join(cls)}" style="{style}{mh}">{heading(b)}</div>'
     if t == "grid":
         cells = "".join(
-            f'<a class="cell" href="{esc(i["link"])}"><img src="{url(i["src"])}"{srcset(i["src"])} '
-            f'sizes="(max-width:600px) 46vw, 230px" alt="{esc(i["title"])}" loading="lazy" decoding="async">'
+            f'<a class="cell" href="{esc(i["link"])}"><img src="{url("thumbs/" + Path(i["src"]).stem + ".jpg")}" '
+            f'alt="{esc(i["title"])}" loading="lazy" decoding="async">'
             f'<span>{esc(i["title"])}</span></a>' for i in b["items"])
         return f'<div class="{" ".join(cls)}" style="{style}">{cells}</div>'
     if t == "video":
