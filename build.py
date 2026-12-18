@@ -16,9 +16,10 @@ IMAGES = DIST / "images"      # every image lives here, once
 COL = 930  # width of the original centered column, in px
 
 def esc(s): return html.escape(s or "", quote=True)
-def url(name): return "images/" + quote(name)
+def url(name): return name if name.startswith("http") else "images/" + quote(name)
 
 def srcset(name):
+    if name.startswith("http"): return ""
     stem, dot, ext = name.rpartition(".")
     retina = f"{stem}-r.{ext}"
     if (IMAGES / retina).exists():

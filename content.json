@@ -1,6 +1,10 @@
 {
  "nav": [
   {
+   "label": "news",
+   "href": "news.html"
+  },
+  {
    "label": "about",
    "href": "about.html"
   },
@@ -4371,6 +4375,60 @@
        "link": "irl-instituremiami.html"
       }
      ]
+    }
+   ]
+  },
+  {
+   "file": "news.html",
+   "title": "News",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "blocks": [
+    {
+     "type": "heading",
+     "x": 20,
+     "w": 890,
+     "gap": 55,
+     "text": "news",
+     "minHeight": 58,
+     "size": 24,
+     "color": "#000000",
+     "align": "left"
+    },
+    {
+     "type": "image",
+     "src": "https://images.squarespace-cdn.com/content/v1/571fbbde55598659e3701ed6/8de7de68-7217-4e0d-8559-5a4a86e1b973/05_Castaneda_FrailejonRaft2.png?format=1500w",
+     "alt": "Camoflux: Artifacts by Leo Castañeda at Fredric Snitzer Gallery",
+     "x": 20,
+     "w": 890,
+     "ratio": 1.7781,
+     "gap": 40,
+     "link": "https://www.snitzer.com/exhibitions#/leo-castaneda-camoflux-artifacts/"
+    },
+    {
+     "type": "heading",
+     "x": 20,
+     "w": 890,
+     "gap": 28,
+     "text": "Camoflux: Artifacts",
+     "minHeight": 40,
+     "size": 24,
+     "color": "#000000",
+     "align": "left",
+     "link": "https://www.snitzer.com/exhibitions#/leo-castaneda-camoflux-artifacts/"
+    },
+    {
+     "type": "text",
+     "x": 20,
+     "w": 640,
+     "gap": 10,
+     "color": "rgb(60, 60, 60)",
+     "size": 16,
+     "lineHeight": 22,
+     "align": "left",
+     "linkColor": "rgb(10, 122, 18)",
+     "html": "<p>Solo exhibition, Fredric Snitzer Gallery, Miami</p>\n<p>November 29, 2026 – January 22, 2027</p>\n<p class=\"sp\"></p>\n<p>Camoflux: Artifacts digs into the making of the worlds Castañeda showed at the 2026 Whitney Biennial. Sculpture, painting, drawing, and software cross into one another as characters are sculpted in virtual reality, printed in resin, painted in oil, drawn over in ink, and scanned back into the game, with the marks of every step left visible.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://www.snitzer.com/exhibitions#/leo-castaneda-camoflux-artifacts/\" target=\"_blank\" rel=\"noopener\">View the exhibition at Fredric Snitzer Gallery</a></p>"
     }
    ]
   }

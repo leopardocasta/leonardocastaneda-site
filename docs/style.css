@@ -110,3 +110,9 @@ a.ov:hover { opacity: .75; }
 .b.grid .cell:hover img{opacity:.75}
 .b.grid span{display:block;font-size:12px;line-height:15px;margin-top:6px}
 @media (max-width:600px){.b.grid{grid-template-columns:repeat(2,1fr);gap:16px 10px}}
+
+/* narrow phones: name on one line, menu on the next, so 5 tabs fit */
+@media (max-width: 480px) {
+  .top { height: auto; flex-wrap: wrap; justify-content: center; row-gap: 9px; padding: 11px 14px; }
+  .top nav { gap: 18px; }
+}
