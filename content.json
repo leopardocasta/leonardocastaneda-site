@@ -3180,49 +3180,6 @@
     },
     {
      "type": "image",
-     "src": "2026 artport a history of internet art installation view 3.jpg",
-     "alt": "Visitors in artport: A History of Internet Art at the Whitney",
-     "x": 200,
-     "w": 530,
-     "ratio": 0.7582,
-     "gap": 60,
-     "artportShow": true
-    },
-    {
-     "type": "text",
-     "html": "<p>artport: A History of Internet Art, Whitney Museum of American Art, 2026.</p>",
-     "color": "#ffffff",
-     "size": 14,
-     "align": "left",
-     "lineHeight": 17,
-     "x": 200,
-     "w": 530,
-     "gap": 10,
-     "artportShow": true
-    },
-    {
-     "type": "image",
-     "src": "2026 camoflux recall grotto installation whitney.jpg",
-     "alt": "Installation view of Camoflux: Recall Grotto in artport: A History of Internet Art",
-     "full": true,
-     "ratio": 1.5004,
-     "gap": 60,
-     "artportShow": true
-    },
-    {
-     "type": "text",
-     "html": "<p>Camoflux: Recall Grotto, installation view, artport: A History of Internet Art, 2026.</p>",
-     "color": "#ffffff",
-     "size": 14,
-     "align": "left",
-     "lineHeight": 17,
-     "x": 13,
-     "w": 676,
-     "gap": 10,
-     "artportShow": true
-    },
-    {
-     "type": "image",
      "src": "2026 camoflux recall grotto installation whitney 3.jpg",
      "alt": "Visitors playing Camoflux: Recall Grotto at the Whitney",
      "x": 200,
@@ -3234,6 +3191,28 @@
     {
      "type": "text",
      "html": "<p>Visitors playing Camoflux: Recall Grotto.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 200,
+     "w": 530,
+     "gap": 10,
+     "artportShow": true
+    },
+    {
+     "type": "image",
+     "src": "2026 artport a history of internet art installation view 3.jpg",
+     "alt": "Visitors in artport: A History of Internet Art at the Whitney",
+     "x": 200,
+     "w": 530,
+     "ratio": 0.7582,
+     "gap": 60,
+     "artportShow": true
+    },
+    {
+     "type": "text",
+     "html": "<p>artport: A History of Internet Art, Whitney Museum of American Art, 2026.</p>",
      "color": "#ffffff",
      "size": 14,
      "align": "left",
