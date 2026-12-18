@@ -102,3 +102,11 @@ a.ov:hover { opacity: .75; }
   .social img { height: 36px; }
   .b.text { font-size: 15px !important; line-height: 1.4 !important; }
 }
+
+/* full archive thumbnail grid */
+.b.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 16px}
+.b.grid .cell{display:block;color:#666;text-decoration:none}
+.b.grid img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#eee;transition:opacity .2s}
+.b.grid .cell:hover img{opacity:.75}
+.b.grid span{display:block;font-size:12px;line-height:15px;margin-top:6px}
+@media (max-width:600px){.b.grid{grid-template-columns:repeat(2,1fr);gap:16px 10px}}
