@@ -98,6 +98,7 @@ def render(b, parent_w):
     ovs = "".join(overlay(o) for o in b.get("overlays", []))
     if b.get("link"):
         img = f'<a href="{esc(b["link"])}" class="fill">{img}</a>'
+    if ovs: cls.append("has-ov")
     return f'<figure class="{" ".join(cls)}" style="{style}">{img}{ovs}</figure>'
 
 def bg_css(bg):

@@ -79,14 +79,14 @@
      "overlays": [
       {
        "type": "heading",
-       "text": "whitney artport - 2026",
+       "text": "artport: a history of internet art - 2026",
        "link": "whitney-artport.html",
        "size": 15,
        "color": "#ffffff",
        "align": "center",
        "left": 50.0,
        "top": 91.0,
-       "width": 40.0
+       "width": 60.0
       }
      ],
      "tile2026": true
@@ -3104,7 +3104,7 @@
   },
   {
    "file": "whitney-artport.html",
-   "title": "Camoflux Recall Grotto",
+   "title": "Camoflux: Recall Grotto | artport: A History of Internet Art",
    "background": {
     "color": "#1d7c62",
     "image": "2026 camoflux recall grotto hd screenshot.jpg",
@@ -3123,8 +3123,8 @@
      "children": [
       {
        "type": "heading",
-       "text": "Camoflux Recall Grotto",
-       "sub": "Web-based game<br>Commissioned for the Whitney Biennial 2026<br>artport, Whitney Museum of American Art",
+       "text": "Camoflux: Recall Grotto",
+       "sub": "Web-based game, 2026<br>Commissioned by the Whitney Museum of American Art for artport<br>On view in artport: A History of Internet Art",
        "size": 30,
        "color": "#000000",
        "align": "center",
@@ -3185,6 +3185,61 @@
      "x": 13,
      "w": 676,
      "gap": 10
+    },
+    {
+     "type": "panel",
+     "color": "rgb(255, 255, 255)",
+     "x": 31,
+     "w": 854,
+     "gap": 110,
+     "padBottom": 70,
+     "artportShow": true,
+     "children": [
+      {
+       "type": "heading",
+       "text": "artport: A History of Internet Art",
+       "sub": "Whitney Museum of American Art, New York, Floor 6<br>November 21, 2026 – March 28, 2027",
+       "size": 30,
+       "color": "#000000",
+       "align": "center",
+       "x": 90,
+       "w": 674,
+       "gap": 54
+      },
+      {
+       "type": "text",
+       "color": "rgb(0, 0, 0)",
+       "size": 16,
+       "lineHeight": 22,
+       "align": "left",
+       "linkColor": "rgb(10, 122, 18)",
+       "x": 90,
+       "w": 674,
+       "gap": 40,
+       "html": "<p>artport: A History of Internet Art celebrates the 25th anniversary of artport, the online gallery the Whitney launched in 2001 to commission net art. Shown both online and in the museum, the exhibition traces a quarter century of internet art through more than 100 works made for artport.</p>\n<p class=\"sp\"></p>\n<p>The sixth-floor galleries are organized around artport's main kinds of commissions: the Gate Pages (2001–06), the commissioned works, and the Sunrise/Sunset and On the Hour series. An open floor plan sets the works out like browser windows floating in the room, and many of them can be played. Camoflux: Recall Grotto is installed as a large projection with a controller for visitors.</p>\n<p class=\"sp\"></p>\n<p>Organized by Christiane Paul, Curator of Digital Art, with David Lisbon, Curatorial Assistant, and Colin Brooks, Head of Digital Development.</p>\n<p class=\"sp\"></p>\n<p><a href=\"https://whitney.org/exhibitions/artport-25\" target=\"_blank\" rel=\"noopener\">About the exhibition at whitney.org</a></p>"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "2026 camoflux recall grotto installation whitney.jpg",
+     "alt": "Installation view of Camoflux: Recall Grotto in artport: A History of Internet Art",
+     "full": true,
+     "ratio": 1.5004,
+     "gap": 110,
+     "artportShow": true
+    },
+    {
+     "type": "text",
+     "html": "<p>Installation view, artport: A History of Internet Art, Whitney Museum of American Art, 2026.</p>",
+     "color": "#ffffff",
+     "size": 14,
+     "align": "left",
+     "lineHeight": 17,
+     "x": 13,
+     "w": 676,
+     "gap": 10,
+     "artportShow": true
     },
     {
      "type": "panel",
