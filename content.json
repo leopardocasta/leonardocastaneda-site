@@ -2110,162 +2110,6 @@
      "gap": 44
     },
     {
-     "type": "heading",
-     "x": 13,
-     "w": 760,
-     "gap": 129,
-     "text": "Camoflux: Incendio Igapó",
-     "minHeight": 60,
-     "size": 30,
-     "color": "#fefefe",
-     "align": "left",
-     "link": "whitney-biennial.html",
-     "dec17b": true
-    },
-    {
-     "type": "text",
-     "html": "<p>Video game installation with sculptural furniture and wallpaper, 2023-26</p>\n<p>Whitney Biennial 2026, Whitney Museum of American Art, New York</p>\n<p>Collection of the Whitney Museum of American Art. Camoflux Incendio Igapó 360 is in the collection of the Thoma Foundation.</p>\n<p><a href=\"whitney-biennial.html\">More</a></p>",
-     "color": "rgb(255, 255, 255)",
-     "size": 18,
-     "align": "left",
-     "lineHeight": 22,
-     "linkColor": "rgb(84, 255, 91)",
-     "x": 21,
-     "w": 600,
-     "gap": 20,
-     "dec17b": true
-    },
-    {
-     "type": "image",
-     "src": "2026 whitney biennial incendio igapo installation films about artists.jpg",
-     "alt": "Camoflux: Incendio Igapó at the Whitney Biennial 2026",
-     "full": true,
-     "ratio": 1.7123,
-     "gap": 44,
-     "link": "whitney-biennial.html",
-     "dec17b": true
-    },
-    {
-     "type": "heading",
-     "x": 13,
-     "w": 760,
-     "gap": 129,
-     "text": "Camoflux Recall Grotto",
-     "minHeight": 60,
-     "size": 30,
-     "color": "#fefefe",
-     "align": "left",
-     "link": "whitney-artport.html",
-     "dec17b": true
-    },
-    {
-     "type": "text",
-     "html": "<p>Web-based game, 2026</p>\n<p>Commissioned by the Whitney Museum of American Art for artport</p>\n<p>A slow garden game: as an organic drone, gather water and sunlight to grow cyberflora that reveal holographic memories.</p>\n<p><a href=\"https://whitney.org/exhibitions/camoflux-recall-grotto\" target=\"_blank\" rel=\"noopener\">Play on artport</a></p>\n<p><a href=\"whitney-artport.html\">More</a></p>",
-     "color": "rgb(255, 255, 255)",
-     "size": 18,
-     "align": "left",
-     "lineHeight": 22,
-     "linkColor": "rgb(84, 255, 91)",
-     "x": 21,
-     "w": 600,
-     "gap": 20,
-     "dec17b": true
-    },
-    {
-     "type": "image",
-     "src": "2026 camoflux recall grotto artport screenshot.jpg",
-     "alt": "Camoflux Recall Grotto",
-     "full": true,
-     "ratio": 1.3333,
-     "gap": 44,
-     "link": "whitney-artport.html",
-     "dec17b": true
-    },
-    {
-     "type": "heading",
-     "x": 13,
-     "w": 760,
-     "gap": 129,
-     "text": "Camoflux: Machine Mangrove",
-     "minHeight": 60,
-     "size": 30,
-     "color": "#fefefe",
-     "align": "left",
-     "link": "elektra-biennial.html",
-     "dec17b": true
-    },
-    {
-     "type": "text",
-     "html": "<p>Video game installation, 2026</p>\n<p>F(R)ICTION: Art and Games, 8th ELEKTRA Biennial, Arsenal Contemporary Art Montréal</p>\n<p><a href=\"elektra-biennial.html\">More</a></p>",
-     "color": "rgb(255, 255, 255)",
-     "size": 18,
-     "align": "left",
-     "lineHeight": 22,
-     "linkColor": "rgb(84, 255, 91)",
-     "x": 21,
-     "w": 600,
-     "gap": 20,
-     "dec17b": true
-    },
-    {
-     "type": "image",
-     "src": "2026 elektra machine mangrove nina gibelin souchon 09064.jpg",
-     "alt": "Camoflux: Machine Mangrove at ELEKTRA",
-     "full": true,
-     "ratio": 1.4002,
-     "gap": 44,
-     "link": "elektra-biennial.html",
-     "dec17b": true
-    },
-    {
-     "type": "heading",
-     "x": 13,
-     "w": 760,
-     "gap": 129,
-     "text": "Camoflux Mangrove Biome",
-     "minHeight": 60,
-     "size": 30,
-     "color": "#fefefe",
-     "align": "left",
-     "link": "camofluxmangrovebiome.html",
-     "dec17b": true
-    },
-    {
-     "type": "text",
-     "html": "<p>Three-channel ultra high definition video installation, 2023-24</p>\n<p>Sea Change, Pérez Art Museum Miami</p>\n<p><a href=\"camofluxmangrovebiome.html\">More</a></p>",
-     "color": "rgb(255, 255, 255)",
-     "size": 18,
-     "align": "left",
-     "lineHeight": 22,
-     "linkColor": "rgb(84, 255, 91)",
-     "x": 21,
-     "w": 600,
-     "gap": 20,
-     "dec17b": true
-    },
-    {
-     "type": "image",
-     "src": "levels - bosses camoflux mangrove biome 2023-24 perez art museum miami med leo castaneda.jpg",
-     "alt": "Camoflux Mangrove Biome at PAMM",
-     "full": true,
-     "ratio": 1.5004,
-     "gap": 44,
-     "link": "camofluxmangrovebiome.html",
-     "dec17b": true
-    },
-    {
-     "type": "heading",
-     "x": 13,
-     "w": 760,
-     "gap": 129,
-     "text": "Game world",
-     "minHeight": 60,
-     "size": 30,
-     "color": "#fefefe",
-     "align": "left",
-     "dec17b": true
-    },
-    {
      "type": "image",
      "src": "touch terraforming.jpg",
      "alt": "",
@@ -2330,67 +2174,48 @@
     {
      "type": "heading",
      "x": 13,
-     "w": 614,
+     "w": 760,
      "gap": 129,
-     "text": "gestacion: Jardin oculto",
-     "minHeight": 104,
+     "text": "Camoflux: Recall Grotto",
+     "minHeight": 60,
      "size": 30,
      "color": "#fefefe",
-     "align": "left"
+     "align": "left",
+     "link": "whitney-artport.html",
+     "dec17b": true
     },
     {
      "type": "text",
-     "html": "<p>Experimental video game</p>\n<p><a href=\"https://levelsandbosses.itch.io/jardin-oculto\" target=\"_blank\" rel=\"noopener\">itch.io</a></p>\n<p>Museo La Tertulia, Cali, Colombia</p>\n<p>2020</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Premio en arte, Museo La Tertulia Game Jam Lab, Cali, Colombia. A game that will re-integrate into Levels-&amp;-Bosses where players use sustainable resources to feed sculptural seeds and grow liminal entities plus their surrounding environment. As a drone, maintain a mutualistic balance between the external and internal growth, with water, light and nurturing so that the environment flourishes. Made through the Museo La Tertulia (Cali, Colombia) in collaboration with programmer Jaime Soto Kure, musician/artist Victor Gamboa, and vocalist Irene Rodriguez.Guide a drone to grow a garden of abstractions by harmonizing with its surrounding environment.</p>\n<p class=\"sp\"></p>\n<p style=\"font-size:18px;line-height:22px\">Jardín Oculto was later developed into <a href=\"whitney-artport.html\">Camoflux Recall Grotto</a>, commissioned by the Whitney Museum of American Art for artport (2026).</p>",
+     "html": "<p>Web-based game, 2026</p>\n<p>Commissioned by the Whitney Museum of American Art for artport</p>\n<p>A slow garden game: as an organic drone, gather water and sunlight to grow cyberflora that reveal holographic memories.</p>\n<p><a href=\"https://whitney.org/exhibitions/camoflux-recall-grotto\" target=\"_blank\" rel=\"noopener\">Play on artport</a></p>\n<p><a href=\"whitney-artport.html\">More</a></p>",
      "color": "rgb(255, 255, 255)",
-     "size": 30,
+     "size": 18,
      "align": "left",
-     "lineHeight": 36,
-     "linkColor": "rgb(91, 182, 255)",
+     "lineHeight": 22,
+     "linkColor": "rgb(84, 255, 91)",
      "x": 21,
-     "w": 507,
-     "gap": 0
+     "w": 600,
+     "gap": 20,
+     "dec17b": true
     },
     {
      "type": "image",
-     "src": "01 gestacion jardin.jpg",
-     "alt": "",
-     "link": "museo-la-tertulia.html",
+     "src": "2026 camoflux recall grotto artport screenshot.jpg",
+     "alt": "Camoflux Recall Grotto",
      "full": true,
-     "ratio": 1.4062,
-     "frame": [
-      -247,
-      1911,
-      1024
-     ],
-     "gap": 94
+     "ratio": 1.3333,
+     "gap": 44,
+     "link": "whitney-artport.html",
+     "dec17b": true
     },
     {
      "type": "image",
-     "src": "jardinocultolevelsbosses03_1.jpg",
-     "alt": "",
+     "src": "2026 camoflux recall grotto hd screenshot.jpg",
+     "alt": "Camoflux: Recall Grotto",
      "full": true,
-     "ratio": 1.0534,
-     "frame": [
-      -247,
-      1901,
-      1901
-     ],
-     "gap": 0,
-     "cropTop": 534
-    },
-    {
-     "type": "image",
-     "src": "jardin oculto 04.jpg",
-     "alt": "",
-     "full": true,
-     "ratio": 1.2162,
-     "frame": [
-      -247,
-      1901,
-      1184
-     ],
-     "gap": 0,
-     "overlap": 179
+     "ratio": 1.83,
+     "gap": 20,
+     "link": "whitney-artport.html",
+     "dec17b": true
     }
    ]
   },
