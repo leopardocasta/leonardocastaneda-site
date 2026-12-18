@@ -776,18 +776,6 @@
       },
       {
        "type": "heading",
-       "link": "drawings.html",
-       "x": 22,
-       "w": 258,
-       "gap": 47,
-       "text": "drawings",
-       "minHeight": 31,
-       "size": 18,
-       "color": "#3c3c3c",
-       "align": "center"
-      },
-      {
-       "type": "heading",
        "link": "archive.html",
        "x": 22,
        "w": 258,
