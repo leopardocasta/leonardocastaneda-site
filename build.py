@@ -61,7 +61,7 @@ def overlay(o):
     else:
         inner = f'<div class="text">{o.get("html", "")}</div>'
     if o.get("link"):
-        return f'<a class="ov {o["type"]}" style="{st}" href="{esc(o["link"])}">{inner}</a>'
+        return f'<a class="ov {o["type"]}{" sm" if o.get("small") else ""}" style="{st}" href="{esc(o["link"])}">{inner}</a>'
     return f'<div class="ov {o["type"]}" style="{st}">{inner}</div>'
 
 def render(b, parent_w):

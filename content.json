@@ -70,10 +70,10 @@
     },
     {
      "type": "image",
-     "src": "2026 camoflux recall grotto installation whitney 2.jpg",
+     "src": "2026 camoflux recall grotto installation whitney 4.jpg",
      "alt": "Camoflux: Recall Grotto installed at the Whitney Museum of American Art",
      "full": true,
-     "ratio": 1.4993,
+     "ratio": 1.576,
      "gap": 0,
      "link": "whitney-artport.html",
      "overlays": [
@@ -81,12 +81,13 @@
        "type": "heading",
        "text": "artport: a history of internet art - 2026",
        "link": "whitney-artport.html",
-       "size": 15,
+       "size": 12,
        "color": "#ffffff",
        "align": "center",
-       "left": 50.0,
+       "left": 40.0,
        "top": 91.0,
-       "width": 60.0
+       "width": 58.0,
+       "small": true
       }
      ],
      "tile2026": true
