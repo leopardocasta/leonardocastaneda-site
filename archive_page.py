@@ -31,7 +31,7 @@ SECTIONS = [
  ]),
  ("interactive works", [
   ("touch terraforming.jpg", "Camoflux: Levels & Bosses, video game", "video-games.html"),
-  ("screenshot01538 amazon future biome.png", "Camoflux: Levels & Bosses, video game", "video-games.html"),
+  ("screenshot01538 amazon future biome.jpg", "Camoflux: Levels & Bosses, video game", "video-games.html"),
   ("07 levelsbosses pause menu(1).jpg", "Camoflux: Levels & Bosses, pause menu", "video-games.html"),
   ("2026 camoflux recall grotto hd screenshot.jpg", "Camoflux: Recall Grotto, Whitney artport, 2026", "whitney-artport.html"),
   ("2026 camoflux recall grotto artport screenshot.jpg", "Camoflux: Recall Grotto, Whitney artport, 2026", "whitney-artport.html"),

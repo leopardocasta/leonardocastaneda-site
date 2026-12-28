@@ -123,3 +123,10 @@ a.ov:hover { opacity: .75; }
 
 /* all homepage labels share one small size on phones */
 @media (max-width: 600px) { .ov .hd { font-size: 9px !important; } }
+
+/* main heading for search engines and screen readers on pages whose title is an image or the menu */
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h1.site { margin: 0; font: inherit; display: contents; }
+
+/* photos may bleed off the edge, but the page itself never scrolls sideways */
+html, body { overflow-x: clip; }

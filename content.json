@@ -2188,7 +2188,7 @@
     },
     {
      "type": "image",
-     "src": "screenshot01538 amazon future biome.png",
+     "src": "screenshot01538 amazon future biome.jpg",
      "alt": "",
      "full": true,
      "ratio": 1.3408,
@@ -2236,7 +2236,7 @@
     },
     {
      "type": "text",
-     "html": "<p>Web-based game, 2026</p>\n<p>Commissioned by the Whitney Museum of American Art for artport</p>\n<p>A slow garden game: as an organic drone, gather water and sunlight to grow cyberflora that reveal holographic memories.</p>\n<p><a href=\"https://whitney.org/exhibitions/camoflux-recall-grotto\" target=\"_blank\" rel=\"noopener\">Play on artport</a></p>\n<p><a href=\"whitney-artport.html\">More</a></p>",
+     "html": "<p>Web-based game, 2026</p>\n<p>Commissioned by the Whitney Museum of American Art for Whitney Biennial 2026 and artport</p>\n<p>A slow garden game: as an organic drone, gather water and sunlight to grow cyberflora that reveal holographic memories.</p>\n<p><a href=\"https://whitney.org/exhibitions/camoflux-recall-grotto\" target=\"_blank\" rel=\"noopener\">Play on artport</a></p>\n<p><a href=\"whitney-artport.html\">More</a></p>",
      "color": "rgb(255, 255, 255)",
      "size": 18,
      "align": "left",
@@ -3233,7 +3233,7 @@
       {
        "type": "heading",
        "text": "Camoflux: Recall Grotto",
-       "sub": "Web-based game, 2026<br>Commissioned by the Whitney Museum of American Art for artport<br>On view in artport: A History of Internet Art",
+       "sub": "Web-based game, 2026<br>Commissioned by the Whitney Museum of American Art for Whitney Biennial 2026 and artport<br>On view in artport: A History of Internet Art",
        "size": 30,
        "color": "#000000",
        "align": "center",
@@ -4257,7 +4257,7 @@
        "link": "video-games.html"
       },
       {
-       "src": "screenshot01538 amazon future biome.png",
+       "src": "screenshot01538 amazon future biome.jpg",
        "title": "Camoflux: Levels & Bosses, video game",
        "link": "video-games.html"
       },

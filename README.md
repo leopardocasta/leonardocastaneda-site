@@ -14,3 +14,6 @@ https://leonardocastaneda.com
 After editing, run `python build.py`. It rewrites the pages in `docs/`,
 then commit and push. Page names match the old Muse site, so old links
 like about.html keep working.
+
+## Search engines
+`seo.json` holds each page's title and description, plus the text for images. A new page needs an entry there or the build stops. `sitemap.xml`, `robots.txt` and `404.html` are written by the build.
